@@ -1,0 +1,10 @@
+# Python 3.10 or newer. Install with:  pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+Pillow>=10.0
+# optional: Figure 2 is laid out as HTML and photographed by a headless browser
+playwright>=1.40     # then run once: python -m playwright install chromium
+# optional: faster GeoTIFF reading for the maps (Pillow is used when rasterio is absent)
+# rasterio>=1.3

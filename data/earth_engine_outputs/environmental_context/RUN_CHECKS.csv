@@ -1,0 +1,28 @@
+check,result,detail
+every ring within 0.25% of the area of its circle,PASS,input check (the run stops on FAIL)
+MapBiomas collection 11 holds every year 1985–2024,PASS,input check (the run stops on FAIL)
+one MapBiomas image per year in the collection used,PASS,input check (the run stops on FAIL)
+RONI file read and covering 1980–2024,PASS,input check (the run stops on FAIL)
+S9 ERA5-Land: HC and UFPR read different cells,PASS,mean |ΔT2m| between sites = 0.086 °C
+"S5 MapBiomas: exactly one collection_id used, one image per year",PASS,"used: collection [11.0], 1985–2024, 40 images; in asset: [10.0, 10.1, 11.0]"
+S6 MODIS: grass series with enough pixels in the primary rings,PASS,"unusable grass series (median n_pix < 10): UFPR buf_1km (0), UFPR buf_2km (0), UFPR buf_5km (8), HC buf_1km (0), HC buf_2km (0)"
+S6 primary ring UFPR = buf_10km,PASS,median n_pix 399.0
+S6 primary ring HC = buf_10km,PASS,median n_pix 160.0
+S6 phenology: cycles in the primary ring pass the noise floor,PASS,"0 cycles below SNR_MIN = 3.0; 0 cycles whose top (≥ 75 %) is one composite wide (short pulses, kept and flagged)"
+"S6 phenology: cycles per pollen year (grass, primary ring)",PASS,"years with 2+ cycles: HC 2009/10, HC 2011/12, HC 2018/19, HC 2020/21, UFPR 2005/06, UFPR 2011/12"
+S7 MCD12Q2 medians available for UFPR with ≥ 10 pixels,PASS,ring buf_10km: 24 of 24 years; median pixels 64.5
+S7 MCD12Q2 medians available for HC with ≥ 10 pixels,PASS,ring buf_10km: 23 of 24 years; median pixels 16.0
+S8 Sentinel-2 scenes for hirst_2018,PASS,"L2A 13, L1C 93, L1C with Cloud Score+ 93"
+S8 Sentinel-2 scenes for hirst_2023_24,PASS,"L2A 145, L1C 146, L1C with Cloud Score+ 146"
+S9.5 INMET A807 parsed,PASS,"2003–2026, 212 complete months; campaign years covered: [2017, 2018, 2023, 2024]"
+"S9.5 ERA5-Land Tmax vs station (daily, campaign windows): |bias| < 1 °C and r > 0.9",WARN,"daily, hirst_2018 window: bias -2.11, r 0.94, n 530; daily, hirst_2023_24 window: bias -2.13, r 0.95, n 733"
+S13.1 SISAM parsed,PASS,bulk_6h: 2000-01-01 → 2019-12-01; reanalise_daily: 2010-01-01 → 2025-12-01
+S13.1 SISAM bulk gases present,PASS,present
+file SYNTHESIS_campaign_context.csv,PASS,present
+file SYNTHESIS_site_comparison.csv,PASS,present
+file chirps_window_sums_by_pollen_year.csv,PASS,present
+file thermal_time_from_1Jul_1991_2024.csv,PASS,present
+file roni_long.csv,PASS,present
+S4 rings within 0.25% of the circle area (1 m tolerance),PASS,deficit -0.123% to -0.059% of the circle
+S6.1 grass-share sensitivity table written,PASS,"12 series (thresholds [0.25, 0.5, 0.75])"
+S7 MCD12Q2 read with QA_Overall_1 <= MCD_QA_MAX,PASS,MCD_QA_MAX = 1

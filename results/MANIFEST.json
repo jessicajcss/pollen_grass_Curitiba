@@ -1,0 +1,2042 @@
+{
+ "run": {
+  "finished_utc": "2026-12-03T06:11:53Z",
+  "mode": "complete",
+  "complete_and_all_numbers_reproduced": true,
+  "exit_code": 0,
+  "expected_values_text_version": [
+   "2026-12-03"
+  ]
+ },
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+  "packages": {
+   "numpy": "2.5.3",
+   "pandas": "3.0.5",
+   "scipy": "1.18.1",
+   "matplotlib": "3.11.2",
+   "Pillow": "12.3.0"
+  }
+ },
+ "steps": [
+  {
+   "step": "step1",
+   "script": "steps/step1_pollen_counts.py",
+   "seconds": 2.0,
+   "return_code": 0,
+   "reason": "",
+   "status": "OK",
+   "inputs": [
+    {
+     "file": "data/pollen/poaceae_hirst_2023_2024_monthly_means.csv",
+     "bytes": 1189,
+     "sha256": "5080ab4957005a2df45245e417d1d9659df67cd62b5a0c01d62c77f715cbeb98"
+    },
+    {
+     "file": "data/pollen/poaceae_hirst_2018_read_from_figure.csv",
+     "bytes": 1633,
+     "sha256": "cdadb414407e843ab3c5b0ce1e52019466273f3694541163f36ad0afd654221a"
+    }
+   ],
+   "outputs": [
+    {
+     "file": "results/step1/conversion_factor.csv",
+     "bytes": 239,
+     "sha256": "dbaff2a21072af01d7bd3bb66e15fc749cdb6884fec04575b25b5078e0247c1b"
+    },
+    {
+     "file": "results/step1/monthly_counts_and_intervals.csv",
+     "bytes": 492,
+     "sha256": "ac0bce307ca22f6d7dda70efb31ce0edd3175aa0b67631c3f26d54fa998e9d72"
+    },
+    {
+     "file": "results/step1/possible_counts_per_month.csv",
+     "bytes": 2282,
+     "sha256": "8c2cf9d80f0d64b6af9f266d3148b250671568ea28aa3bdc1cddc30a1cc17694"
+    },
+    {
+     "file": "results/step1/month_comparisons.csv",
+     "bytes": 196,
+     "sha256": "a10a228fa989ec7727102c1183c45456b235b0ed5e0f07e66b6fc248069b386f"
+    },
+    {
+     "file": "results/step1/high_against_other_months.csv",
+     "bytes": 1183,
+     "sha256": "20700a957abbd20ec54fc1c9dacae3d6b0fc81f891b5e3dcf3d5f6feb3a4585a"
+    }
+   ]
+  },
+  {
+   "step": "step2",
+   "script": "steps/step2_greenness_phenology.py",
+   "seconds": 2.2,
+   "return_code": 0,
+   "reason": "",
+   "status": "OK",
+   "inputs": [
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_grass_buf_10km_2000_2024.csv",
+     "bytes": 19633,
+     "sha256": "7c379fbaf6c938e7398761528718a5a76b8da357174344db546839adfb2a657a"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_grass_buf_10km_2000_2024.csv",
+     "bytes": 19570,
+     "sha256": "596ecbaaa717fb1bf85bd73d0ba32fb2a6a0d27f00034f49d7acd07c4a3aa00f"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/phenology_metrics_mod13q1.csv",
+     "bytes": 50611,
+     "sha256": "045246dd16da2f41866f0f28438bf8e40f7f3c112535439b8632da528daaf573"
+    }
+   ],
+   "outputs": [
+    {
+     "file": "results/step2/cycles_by_pollen_year.csv",
+     "bytes": 9037,
+     "sha256": "01aae190aaff87faad27424c9ace660860251492044ee619c56488428a419c96"
+    },
+    {
+     "file": "results/step2/medians_and_campaign_years.csv",
+     "bytes": 1456,
+     "sha256": "0f57a83be253a9012ac58db1ef33b3260634a578960138267ef4fd8f29fbc3ff"
+    },
+    {
+     "file": "results/step2/rule_tests.csv",
+     "bytes": 1151,
+     "sha256": "43516af1fbc1010a7191817b960d8c153d11bf8d1cf416ec5a0005c628a70421"
+    },
+    {
+     "file": "results/step2/smoothing_window_sensitivity.csv",
+     "bytes": 1046,
+     "sha256": "abd723272e301296fc972806d0a1817a50cf97bdccb42c21a3cda13b04eafb3e"
+    },
+    {
+     "file": "results/step2/check_against_notebook.csv",
+     "bytes": 173,
+     "sha256": "e539c42b09e618ea40be8682a0fb17371edf29f3bd5ccd401821edacfe4ef39e"
+    }
+   ]
+  },
+  {
+   "step": "step3",
+   "script": "steps/step3_land_cover_change.py",
+   "seconds": 0.4,
+   "return_code": 0,
+   "reason": "",
+   "status": "OK",
+   "inputs": [
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_1km.csv",
+     "bytes": 10939,
+     "sha256": "f1de8854a041573a2dca143c5144fee9e97d5f295be1d8c7eb9850f364334bce"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_2km.csv",
+     "bytes": 12438,
+     "sha256": "539ed988284375c4a089ac557ff9abafc2326475ec6176d2385436214d5c7987"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_5km.csv",
+     "bytes": 18159,
+     "sha256": "07a1333156f580db8b887ff3efd483fd31b7599f8c8c518f5c654e5212462781"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_10km.csv",
+     "bytes": 21931,
+     "sha256": "3ed638268654623fdbf54c90cd16dfc3c2949399cb7f7b45355b5560707c25c7"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_25km.csv",
+     "bytes": 25105,
+     "sha256": "329f1c165d84ce860b6818bd4258cb434d67e24dab474d1ed3dbe2c90dcd3c43"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_ann_10_25km.csv",
+     "bytes": 25101,
+     "sha256": "841c548b537558ff242c8c544df0bf025961cf8f3bb1ad48026e59e661501d9c"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_1km.csv",
+     "bytes": 6144,
+     "sha256": "bda5dc777ac417b8c03de65bd7f087b1a2e124bf2581c653ca657d0e4bfb24d6"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_2km.csv",
+     "bytes": 6144,
+     "sha256": "252e96187ea0623184820d46c2955f003b164e85e4ad19b1292c66c5b44720e4"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_5km.csv",
+     "bytes": 19629,
+     "sha256": "05c588214f0aec855ffa3235284ed58216b7fe4678e616b27b6130a502cfabb7"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_10km.csv",
+     "bytes": 24308,
+     "sha256": "276dcca5b8fab83a7301cfc9b3126a52501f6ca10abfa6c5ff235052348ad935"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_25km.csv",
+     "bytes": 25429,
+     "sha256": "9a59e3cf5a326c6b23405f15027d45fa0ae58c77f9614eda3572fa59f6093852"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_ann_10_25km.csv",
+     "bytes": 25364,
+     "sha256": "71fa032361d40bb41313891307bd1b253b34346796ebf96d239080d994a6887a"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_transitions_CP_rooftop_2018_2324_5km_1985_2024.csv",
+     "bytes": 961,
+     "sha256": "7cdd0edcaca776d80c279ab24cfa0c26c268a9c431f1bc83dfcd1cf584776562"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_transitions_HC_terrace_1981_82_5km_1985_2024.csv",
+     "bytes": 1721,
+     "sha256": "a575fecfe0d4ba359b48f178f698544bb5960e7e8df63b1fdefbbc140b1b124e"
+    }
+   ],
+   "outputs": [
+    {
+     "file": "results/step3/grass_and_urban_shares.csv",
+     "bytes": 3780,
+     "sha256": "370501cdd39a8fc340e8d7fdcd101b3271bde9e6eabc864a1d98203ee316fa5c"
+    },
+    {
+     "file": "results/step3/largest_transitions_5km.csv",
+     "bytes": 1381,
+     "sha256": "4c7902d4274c7ea6d28f7c247d51e4126cc3c25a629a03be205a9331e0d72b75"
+    }
+   ]
+  },
+  {
+   "step": "step4",
+   "script": "steps/step4_station_83842.py",
+   "seconds": 1.0,
+   "return_code": 0,
+   "reason": "",
+   "status": "OK",
+   "inputs": [
+    {
+     "file": "data/stations/dados_83842_D_1980-01-01_2021-07-24.csv",
+     "bytes": 727459,
+     "sha256": "c158d0a444b58a71fd7a0cd67a3aaad45e565beacfa8e2cd0c6f272ebb2c2a34"
+    },
+    {
+     "file": "data/figures/figure_data.json",
+     "bytes": 771662,
+     "sha256": "b63b790df2a023e4e893d3e618117ae7bc416516feda87df385052a8dc85a003"
+    }
+   ],
+   "outputs": [
+    {
+     "file": "results/step4/inmet_83842_monthly_1980_2021.csv",
+     "bytes": 151005,
+     "sha256": "9096c273d5df81440c520240078cf2c973431f411a4a96cf5aa287ecc6b340e0"
+    },
+    {
+     "file": "results/step4/inmet_83842_seasonal_campaign_years.csv",
+     "bytes": 2296,
+     "sha256": "c541c322bd432c0b160a9830fa24b86a3c3f6cbf0525ecaabcf51f402d714738"
+    },
+    {
+     "file": "results/step4/inmet_83842_thermal_time_by_pollen_year.csv",
+     "bytes": 3261,
+     "sha256": "abee5bc1de7d85be81092679ae492d2c534634666f3d6a02c5fcc0e5a58efd53"
+    },
+    {
+     "file": "results/step4/inmet_83842_hot_days_sep_feb.csv",
+     "bytes": 1536,
+     "sha256": "825e37d18cd3cdc9efd531b3d07670f89199885f11505f7c3eceb65ca1cbb090"
+    },
+    {
+     "file": "results/step4/inmet_83842_rain_windows_by_pollen_year.csv",
+     "bytes": 6061,
+     "sha256": "2bda12f6a0d4f96d7e592498fa3222cd05e937d0416c85ca67b22b8adfd0522c"
+    },
+    {
+     "file": "results/step4/inmet_83842_driest_june_august_windows.csv",
+     "bytes": 193,
+     "sha256": "08cf7c8eaa4d5a941ea7b8131787b71eede5c93c314194d1e2cd121ee5549c41"
+    },
+    {
+     "file": "results/step4/era5land_HC_vs_station_83842_1981_82.csv",
+     "bytes": 1003,
+     "sha256": "5ac0198a59e5d765e19354af4cb972867a59e483610a0475a69a5ff66eb76b87"
+    },
+    {
+     "file": "results/step4/station_83842_summary.json",
+     "bytes": 5460,
+     "sha256": "90e49f4322d267d7b6cea51a97f30140654f22b59f98c3c40604d69961eb0841"
+    }
+   ]
+  },
+  {
+   "step": "step5",
+   "script": "steps/step5_hospital_admissions.py",
+   "seconds": 1.0,
+   "return_code": 0,
+   "reason": "",
+   "status": "OK",
+   "inputs": [
+    {
+     "file": "data/health/asthma_admissions_curitiba_monthly_2023_2024.csv",
+     "bytes": 2581,
+     "sha256": "2f4ee6d34b8caa2656935372a540ee2cffc4335abf1166d7d87a20579bce2f57"
+    },
+    {
+     "file": "data/pollen/poaceae_hirst_2023_2024_monthly_means.csv",
+     "bytes": 1189,
+     "sha256": "5080ab4957005a2df45245e417d1d9659df67cd62b5a0c01d62c77f715cbeb98"
+    }
+   ],
+   "outputs": [
+    {
+     "file": "results/step5/admissions_rates.csv",
+     "bytes": 378,
+     "sha256": "3587f2e3c577c14df070b3084f8cdb7a1725df626f10ade5f0db19d488106516"
+    }
+   ]
+  },
+  {
+   "step": "step6",
+   "script": "steps/step6_table_s2_stations.py",
+   "seconds": 0.7,
+   "return_code": 0,
+   "reason": "",
+   "status": "OK",
+   "inputs": [
+    {
+     "file": "data/stations/inmet_daily_all_stations.csv",
+     "bytes": 1975321,
+     "sha256": "5b99e79b5a40d7b715e1f560f4117ae8ed24b976db46a11396af34f837747bab"
+    },
+    {
+     "file": "data/stations/inmet_daily_all_stations_hours_on_air_temperature.csv",
+     "bytes": 1638998,
+     "sha256": "65061329469aaf8193b66004ab03a40700ba953d2632dd8d96d428cb70875989"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/era5land_monthly_anomalies_vs_1991_2020.csv",
+     "bytes": 2007180,
+     "sha256": "b5b5874718c339ba9ffdaae1c4a5072c80f0a658e588804e38d34c7e33aa0a9c"
+    }
+   ],
+   "outputs": [
+    {
+     "file": "results/step6/table_s2.csv",
+     "bytes": 387,
+     "sha256": "529007069848e4bd44fcb5b07a6773ed9cc90af17f5aa04f5ec81f11cfd09bb7"
+    },
+    {
+     "file": "results/step6/table_s2_sensitivity_separate_annual_means.csv",
+     "bytes": 198,
+     "sha256": "4dee77dffa17f170942787b72de5d5fde33e5ed783bd7e602ef1bf867ca826df"
+    },
+    {
+     "file": "results/step6/table_s2_rule_on_air_temperature.csv",
+     "bytes": 387,
+     "sha256": "2eace36547d6d61c4c57e6d0d6a1ad485ce29cb9871cdc5782f7964865728b44"
+    },
+    {
+     "file": "results/step6/hours_per_variable.csv",
+     "bytes": 477,
+     "sha256": "06c2348bb24e56423d090697008f5828fe8ab57fa57fe37adad1814ba2cd00c9"
+    },
+    {
+     "file": "results/step6/a807_hot_days_sep_feb.csv",
+     "bytes": 802,
+     "sha256": "fa19ebf1e2c815d643f190513f1b629dd0e90e476654ca5936d89bcb1869a3b1"
+    },
+    {
+     "file": "results/step6/era5land_minus_a807_two_rules.csv",
+     "bytes": 487,
+     "sha256": "9baf59680e501f31535884d5c046d2c6797a052812978f9209c6f8094aec0903"
+    },
+    {
+     "file": "results/step6/a807_months_changed_by_the_rule.csv",
+     "bytes": 142,
+     "sha256": "192245f918c2a41bf12335b6c7eea8846ffd60328fc02dc2add2dfb6a84e73fb"
+    }
+   ]
+  },
+  {
+   "step": "step7",
+   "script": "steps/step7_nearfield_phase.py",
+   "seconds": 0.5,
+   "return_code": 0,
+   "reason": "",
+   "status": "OK",
+   "inputs": [
+    {
+     "file": "data/earth_engine_outputs/near_field/s2_nearfield_per_scene.csv",
+     "bytes": 34421,
+     "sha256": "af036ffc7739f998b51f43c1111e2f48a78369707703e1f8fa7fd9ef30e452fe"
+    },
+    {
+     "file": "data/earth_engine_outputs/near_field/s2_nearfield_phase.csv",
+     "bytes": 1302,
+     "sha256": "22c6a1a30204c3bce5d834c2c1c62e6906904a40c61fe77750281d5f32e5daa1"
+    }
+   ],
+   "outputs": [
+    {
+     "file": "results/step7/table_s5_with_crossing_intervals.csv",
+     "bytes": 2028,
+     "sha256": "3c36243b3a71c3fd6e70953fbda51cbf8da4b1c68b4e220c600aeed6f6f96a16"
+    },
+    {
+     "file": "results/step7/nearfield_matched_dates.csv",
+     "bytes": 1438,
+     "sha256": "505ed518c8a7b30d948eda61b7e02819a9c326c6a92b05d8f696d12d0845ee29"
+    },
+    {
+     "file": "results/step7/nearfield_monthly_medians.csv",
+     "bytes": 28761,
+     "sha256": "4c50b75c53dbe9bc0136a53d1f290b0d0d5a4f48fbcf068274b45b38a5f7b1b2"
+    }
+   ]
+  },
+  {
+   "step": "step8",
+   "script": "steps/step8_air_quality_and_figure_data.py",
+   "seconds": 0.4,
+   "return_code": 0,
+   "reason": "",
+   "status": "OK",
+   "inputs": [
+    {
+     "file": "data/figures/figure_data.json",
+     "bytes": 771662,
+     "sha256": "b63b790df2a023e4e893d3e618117ae7bc416516feda87df385052a8dc85a003"
+    },
+    {
+     "file": "data/health/asthma_admissions_curitiba_monthly_2023_2024.csv",
+     "bytes": 2581,
+     "sha256": "2f4ee6d34b8caa2656935372a540ee2cffc4335abf1166d7d87a20579bce2f57"
+    },
+    {
+     "file": "data/pollen/poaceae_hirst_2023_2024_monthly_means.csv",
+     "bytes": 1189,
+     "sha256": "5080ab4957005a2df45245e417d1d9659df67cd62b5a0c01d62c77f715cbeb98"
+    }
+   ],
+   "outputs": [
+    {
+     "file": "results/step8/sisam_month_coverage.csv",
+     "bytes": 211,
+     "sha256": "684553ec5a7d9dfaf607de9363d3d25afdfb9100a855f1a20c9a44a7375965fb"
+    },
+    {
+     "file": "results/step8/sisam_peak_months.csv",
+     "bytes": 785,
+     "sha256": "34e49dd6f69a386a5da1ac6d5c4dd92763c1fd1c665d70c0e5e61f11a6bed669"
+    },
+    {
+     "file": "results/step8/sisam_summary.csv",
+     "bytes": 240,
+     "sha256": "9a0690107880bb82d0643ffdbb2220ad1b52a5d78a45f0bc5f19195209b45437"
+    },
+    {
+     "file": "results/step8/figure_data_consistency.csv",
+     "bytes": 517,
+     "sha256": "3c2d0a694d224e6980de5591eb685a84d4d3cd51298c009fcf0da4f360c6c301"
+    }
+   ]
+  },
+  {
+   "step": "step9",
+   "script": "steps/step9_native_grid_and_tropomi_support.py",
+   "seconds": 0.5,
+   "return_code": 0,
+   "reason": "",
+   "status": "OK",
+   "inputs": [
+    {
+     "file": "data/earth_engine_outputs/native_grid_check/grid_and_collection.csv",
+     "bytes": 432,
+     "sha256": "ce4e4bbabaa003893125a599c9d3ad321f90bed8c2e790e51f25328ad43b3cf6"
+    },
+    {
+     "file": "data/earth_engine_outputs/native_grid_check/landcover_rings_native_grid.csv",
+     "bytes": 133511,
+     "sha256": "ff64bb6fade5aa283a07188c5d5924c3e6082939afaa6bc73ff9ec9e5ec04ce4"
+    },
+    {
+     "file": "data/earth_engine_outputs/native_grid_check/transitions_5km_1985_2024_native_grid.csv",
+     "bytes": 2232,
+     "sha256": "be342e5d577a3f80040b3c0c0c528b67c7927c541567d5a707d33e23894e556c"
+    },
+    {
+     "file": "data/earth_engine_outputs/native_grid_check/s5p_no2_valid_observations_by_month.csv",
+     "bytes": 22754,
+     "sha256": "f101bed782e252fc1d14a424ddd32ab491bddd5c11ca34eb1482e3eb1fe0792c"
+    },
+    {
+     "file": "data/earth_engine_outputs/native_grid_check/figure_s1_image_identifiers.csv",
+     "bytes": 554,
+     "sha256": "f7c25d2078929cabfbf6fa98ba0ccdc7fc63d45ccc068f5c3d725e796c283b0a"
+    },
+    {
+     "file": "data/earth_engine_outputs/native_grid_check/CHECK_SUMMARY.csv",
+     "bytes": 3114,
+     "sha256": "4cbf9267b23df9e5341be623577d7a2ebad7fdea43f72100ee9f06cda9e94578"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_1km.csv",
+     "bytes": 10939,
+     "sha256": "f1de8854a041573a2dca143c5144fee9e97d5f295be1d8c7eb9850f364334bce"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_2km.csv",
+     "bytes": 12438,
+     "sha256": "539ed988284375c4a089ac557ff9abafc2326475ec6176d2385436214d5c7987"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_5km.csv",
+     "bytes": 18159,
+     "sha256": "07a1333156f580db8b887ff3efd483fd31b7599f8c8c518f5c654e5212462781"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_10km.csv",
+     "bytes": 21931,
+     "sha256": "3ed638268654623fdbf54c90cd16dfc3c2949399cb7f7b45355b5560707c25c7"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_25km.csv",
+     "bytes": 25105,
+     "sha256": "329f1c165d84ce860b6818bd4258cb434d67e24dab474d1ed3dbe2c90dcd3c43"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_ann_1_2km.csv",
+     "bytes": 11445,
+     "sha256": "bff08210c6bb03adb440b58f4404d370023f1238a565d6a92cdf154613152587"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_ann_2_5km.csv",
+     "bytes": 18093,
+     "sha256": "5e996899e76a2aa9ff9110a383f43677986710f77d4feed3f268269bb84ef4d5"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_ann_5_10km.csv",
+     "bytes": 21902,
+     "sha256": "96722907597ccac857dc23667661fe53843d7dabea3c5b5cdb18bbd3603cebd0"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_ann_10_25km.csv",
+     "bytes": 25101,
+     "sha256": "841c548b537558ff242c8c544df0bf025961cf8f3bb1ad48026e59e661501d9c"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_1km.csv",
+     "bytes": 6144,
+     "sha256": "bda5dc777ac417b8c03de65bd7f087b1a2e124bf2581c653ca657d0e4bfb24d6"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_2km.csv",
+     "bytes": 6144,
+     "sha256": "252e96187ea0623184820d46c2955f003b164e85e4ad19b1292c66c5b44720e4"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_5km.csv",
+     "bytes": 19629,
+     "sha256": "05c588214f0aec855ffa3235284ed58216b7fe4678e616b27b6130a502cfabb7"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_10km.csv",
+     "bytes": 24308,
+     "sha256": "276dcca5b8fab83a7301cfc9b3126a52501f6ca10abfa6c5ff235052348ad935"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_25km.csv",
+     "bytes": 25429,
+     "sha256": "9a59e3cf5a326c6b23405f15027d45fa0ae58c77f9614eda3572fa59f6093852"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_ann_1_2km.csv",
+     "bytes": 6144,
+     "sha256": "c70483da0f679794d680b953463127ea5a83c181eb2017399079c0123a958a3a"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_ann_2_5km.csv",
+     "bytes": 19605,
+     "sha256": "52d5c2f4075b389b1e27a4d475c93b56bfab2de3faeba37b1dce7a73232ec6b3"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_ann_5_10km.csv",
+     "bytes": 24258,
+     "sha256": "a3ee61d8619450eef22d5d87bbf19dae0cba5fcdd314fbf6736ee7918cd56ae2"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_ann_10_25km.csv",
+     "bytes": 25364,
+     "sha256": "71fa032361d40bb41313891307bd1b253b34346796ebf96d239080d994a6887a"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_transitions_CP_rooftop_2018_2324_5km_1985_2024.csv",
+     "bytes": 961,
+     "sha256": "7cdd0edcaca776d80c279ab24cfa0c26c268a9c431f1bc83dfcd1cf584776562"
+    },
+    {
+     "file": "data/earth_engine_outputs/environmental_context/mapbiomas_transitions_HC_terrace_1981_82_5km_1985_2024.csv",
+     "bytes": 1721,
+     "sha256": "a575fecfe0d4ba359b48f178f698544bb5960e7e8df63b1fdefbbc140b1b124e"
+    },
+    {
+     "file": "data/figures/figure_data.json",
+     "bytes": 771662,
+     "sha256": "b63b790df2a023e4e893d3e618117ae7bc416516feda87df385052a8dc85a003"
+    }
+   ],
+   "outputs": [
+    {
+     "file": "results/step9/native_grid_vs_ring_tables.csv",
+     "bytes": 1322,
+     "sha256": "0a114a536e5901848b79eb54058cd48fa5c8db8dd3e2dabb33481982699cda00"
+    },
+    {
+     "file": "results/step9/transitions_5km_native_grid_vs_tables.csv",
+     "bytes": 174,
+     "sha256": "a3252dc08f7dce50e3cc0cac77274011f5702a9e74bed5377654e3ba764ac330"
+    },
+    {
+     "file": "results/step9/tropomi_valid_retrievals_summary.csv",
+     "bytes": 264,
+     "sha256": "0a32000cee34eca56bafca9721893b44a587f13d6896c45a1cb062c61505fdb4"
+    },
+    {
+     "file": "results/step9/tropomi_calendar_month_medians.csv",
+     "bytes": 342,
+     "sha256": "198d0d57d5a4ddc0af20ea599d8447b4bd73202540d62cf732bb6c3fa63a9a54"
+    },
+    {
+     "file": "results/step9/tropomi_yearly_maxima.csv",
+     "bytes": 904,
+     "sha256": "ccf55f0163de2fb7b891474ade4e78d5bcddc436627c6bb0aa7baf4f4b7c28f5"
+    },
+    {
+     "file": "results/step9/tropomi_figure_data_check.csv",
+     "bytes": 247,
+     "sha256": "cc250203496cd4e9880de107db4a8df1fd4e042a87c505956145c2a938ff5bda"
+    },
+    {
+     "file": "results/step9/figure_s1_image_identifiers.csv",
+     "bytes": 554,
+     "sha256": "f7c25d2078929cabfbf6fa98ba0ccdc7fc63d45ccc068f5c3d725e796c283b0a"
+    },
+    {
+     "file": "results/step9/summary.json",
+     "bytes": 2146,
+     "sha256": "46a182ed34f9c5ed98520987388e59f0b30bbc483ef11bd18355167a0502f4b1"
+    }
+   ]
+  }
+ ],
+ "checks": {
+  "OK": 59,
+  "DIFFERENT": 0,
+  "ERROR": 0,
+  "NOT RUN": 0
+ },
+ "code": [
+  {
+   "file": "run_all.py",
+   "bytes": 27770,
+   "sha256": "ae061f4d2eddc2997280245fdfb441fb19317f0008df9cbeef1f4731391bd695"
+  },
+  {
+   "file": "expected_values.csv",
+   "bytes": 9634,
+   "sha256": "7807397fc107967ae27e9b24a9c511740609b6979b1431fd2bfd366fb06d13f8"
+  },
+  {
+   "file": "steps/step1_pollen_counts.py",
+   "bytes": 11721,
+   "sha256": "8b2b4e84551886a5752f446e26262a6e944538f97dab318d3aee89c5038e9e04"
+  },
+  {
+   "file": "steps/step2_greenness_phenology.py",
+   "bytes": 15450,
+   "sha256": "aa8cfa4dc057b72e7ceabfa2100fef45c4b15f1bb5bfa5b8c21c04519793f094"
+  },
+  {
+   "file": "steps/step3_land_cover_change.py",
+   "bytes": 5484,
+   "sha256": "97adf8af736111bab1ee2d058b846247168b9536079c690c192127c2ee232170"
+  },
+  {
+   "file": "steps/step4_station_83842.py",
+   "bytes": 16457,
+   "sha256": "cb29966590dacaf28b17c9f446715b5ba8be7cac1b79ff1d3b538f00ed1e7530"
+  },
+  {
+   "file": "steps/step5_hospital_admissions.py",
+   "bytes": 4044,
+   "sha256": "1bd0f18f2e3c4b4186f38e23faad68adb23aea7f8ee638e3801b3eeb780c64e1"
+  },
+  {
+   "file": "steps/step6_table_s2_stations.py",
+   "bytes": 12590,
+   "sha256": "e45402d8e5c0ed0e33accc7980cff6535dd313e0399a0a80ab7210a9dd64617a"
+  },
+  {
+   "file": "steps/step7_nearfield_phase.py",
+   "bytes": 9388,
+   "sha256": "627d8b46c468d12987a15c7b7e501369e18d6b7a0aa8409c5544f7bf9c05ecd7"
+  },
+  {
+   "file": "steps/step8_air_quality_and_figure_data.py",
+   "bytes": 7849,
+   "sha256": "0e515f99a5a438c58d52e3dd4c03a98de4dc3559cddb307f7f99c60bc54d6e2f"
+  },
+  {
+   "file": "steps/step9_native_grid_and_tropomi_support.py",
+   "bytes": 15428,
+   "sha256": "c722584b7cc7011d33475c871eb60bd33ae6de33b80ec8ce1fee0eff8cd6a560"
+  }
+ ],
+ "figure_data": {
+  "file": "data/figures/figure_data.json",
+  "bytes": 771662,
+  "sha256": "b63b790df2a023e4e893d3e618117ae7bc416516feda87df385052a8dc85a003"
+ },
+ "repository_files": [
+  {
+   "file": ".gitignore",
+   "bytes": 59,
+   "sha256": "16a2c3e5123d9dd32f0451c6b2cb46581c9d8d2ea4727813a7252551e1ced345"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1154,
+   "sha256": "288da951fb80d990b890c244de0f1df37b6fa727e1e0e5c7dfe677324ff70e23"
+  },
+  {
+   "file": "LICENSE-DATA.md",
+   "bytes": 1424,
+   "sha256": "bb220b063a560592b79dc9711f3c9eed4e210a7c83efb05b56b794b60a7740b7"
+  },
+  {
+   "file": "README.md",
+   "bytes": 12968,
+   "sha256": "7eb70233cd86a32d379c4f985c830b35cc3e4724a63d35caf15abe111f891026"
+  },
+  {
+   "file": "TUTORIAL.html",
+   "bytes": 402213,
+   "sha256": "5013e89ce8fd9436097a1b806931391c628d1e5272d3695a444a3bd7656c43cf"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/RUN_CHECKS.csv",
+   "bytes": 2639,
+   "sha256": "7038f63adbeda46da30904df19c041df830377d5ac4b1c3c30461d789f58c2e9"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/SYNTHESIS_campaign_context.csv",
+   "bytes": 3472,
+   "sha256": "a1b8b7469f1a1f4eaf52337cfac5a13b275d820042e4b3da0e6896c92c5655ba"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/SYNTHESIS_site_comparison.csv",
+   "bytes": 648,
+   "sha256": "a8f7a85a340e91df38b0489c36560a6ba12006070bac8c25fa6e9bf5558bca96"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/chirps_monthly_10km_1981_2024.csv",
+   "bytes": 38503,
+   "sha256": "98c980b99f20693b66fd56873cf7a59b8b5876ddbc4c8c1be854ebc98b7d9af9"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/chirps_window_sums_by_pollen_year.csv",
+   "bytes": 11233,
+   "sha256": "39b3ddf90bf191465ddf0e16c63269ed5fafa725b23d91b9b09207b1db2de15c"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/era5land_monthly_anomalies_vs_1991_2020.csv",
+   "bytes": 2007180,
+   "sha256": "b5b5874718c339ba9ffdaae1c4a5072c80f0a658e588804e38d34c7e33aa0a9c"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/era5land_vs_inmet_bias.csv",
+   "bytes": 5481,
+   "sha256": "94f5095941a16960dd1420f528928d2b0f052544388f48e84cf768f5c1b80d31"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/evi_climatology_anomalies_HC_grass_ann_10_25km.csv",
+   "bytes": 97907,
+   "sha256": "14ead414e019684bab3099b92151bf2ccfdacebfd5a7991dd432c2dd00e35f55"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/evi_climatology_anomalies_HC_grass_buf_10km.csv",
+   "bytes": 94770,
+   "sha256": "6e2651838941418aa059df8937745e82db4e81162a00cae908cd1dae1e5b6a35"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/evi_climatology_anomalies_HC_grass_buf_5km.csv",
+   "bytes": 88299,
+   "sha256": "95f22a1a54e771c79634961e1c4fc1d5cac0e6e916a33fc3477792acecda4d12"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/evi_climatology_anomalies_UFPR_grass_ann_10_25km.csv",
+   "bytes": 99084,
+   "sha256": "54d0e1056274ae27917dfcfb61e8dd19769a4ada536806adb3e9bd8adbde41ca"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/evi_climatology_anomalies_UFPR_grass_buf_10km.csv",
+   "bytes": 96105,
+   "sha256": "e1f9c828775934650988545001d849842ff024ccac2515f1d4a2d68caa299e9e"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/gimms3g_ndvi_10km_HC_1981_2013_with_anomalies.csv",
+   "bytes": 93630,
+   "sha256": "05e1f2383d36b45f4102ea4addc97a2ab6223e5127c1e33db6f7e88986566539"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_class21_sensitivity.csv",
+   "bytes": 4156,
+   "sha256": "04c2ddb60c663eff835a0d45504cdb7e90cd8b4a5304e2eda31b848432683fea"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_collection_used.txt",
+   "bytes": 2289,
+   "sha256": "2e4ca4ee19a97dc93c61d80e504d434608057657ac5bae56efbd0038acb81e4b"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_ann_0_1km.csv",
+   "bytes": 10939,
+   "sha256": "f1de8854a041573a2dca143c5144fee9e97d5f295be1d8c7eb9850f364334bce"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_ann_10_25km.csv",
+   "bytes": 25101,
+   "sha256": "841c548b537558ff242c8c544df0bf025961cf8f3bb1ad48026e59e661501d9c"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_ann_1_2km.csv",
+   "bytes": 11445,
+   "sha256": "bff08210c6bb03adb440b58f4404d370023f1238a565d6a92cdf154613152587"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_ann_2_5km.csv",
+   "bytes": 18093,
+   "sha256": "5e996899e76a2aa9ff9110a383f43677986710f77d4feed3f268269bb84ef4d5"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_ann_5_10km.csv",
+   "bytes": 21902,
+   "sha256": "96722907597ccac857dc23667661fe53843d7dabea3c5b5cdb18bbd3603cebd0"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_10km.csv",
+   "bytes": 21931,
+   "sha256": "3ed638268654623fdbf54c90cd16dfc3c2949399cb7f7b45355b5560707c25c7"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_1km.csv",
+   "bytes": 10939,
+   "sha256": "f1de8854a041573a2dca143c5144fee9e97d5f295be1d8c7eb9850f364334bce"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_25km.csv",
+   "bytes": 25105,
+   "sha256": "329f1c165d84ce860b6818bd4258cb434d67e24dab474d1ed3dbe2c90dcd3c43"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_2km.csv",
+   "bytes": 12438,
+   "sha256": "539ed988284375c4a089ac557ff9abafc2326475ec6176d2385436214d5c7987"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_CP_rooftop_2018_2324_buf_5km.csv",
+   "bytes": 18159,
+   "sha256": "07a1333156f580db8b887ff3efd483fd31b7599f8c8c518f5c654e5212462781"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_ann_0_1km.csv",
+   "bytes": 6144,
+   "sha256": "bda5dc777ac417b8c03de65bd7f087b1a2e124bf2581c653ca657d0e4bfb24d6"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_ann_10_25km.csv",
+   "bytes": 25364,
+   "sha256": "71fa032361d40bb41313891307bd1b253b34346796ebf96d239080d994a6887a"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_ann_1_2km.csv",
+   "bytes": 6144,
+   "sha256": "c70483da0f679794d680b953463127ea5a83c181eb2017399079c0123a958a3a"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_ann_2_5km.csv",
+   "bytes": 19605,
+   "sha256": "52d5c2f4075b389b1e27a4d475c93b56bfab2de3faeba37b1dce7a73232ec6b3"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_ann_5_10km.csv",
+   "bytes": 24258,
+   "sha256": "a3ee61d8619450eef22d5d87bbf19dae0cba5fcdd314fbf6736ee7918cd56ae2"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_10km.csv",
+   "bytes": 24308,
+   "sha256": "276dcca5b8fab83a7301cfc9b3126a52501f6ca10abfa6c5ff235052348ad935"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_1km.csv",
+   "bytes": 6144,
+   "sha256": "bda5dc777ac417b8c03de65bd7f087b1a2e124bf2581c653ca657d0e4bfb24d6"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_25km.csv",
+   "bytes": 25429,
+   "sha256": "9a59e3cf5a326c6b23405f15027d45fa0ae58c77f9614eda3572fa59f6093852"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_2km.csv",
+   "bytes": 6144,
+   "sha256": "252e96187ea0623184820d46c2955f003b164e85e4ad19b1292c66c5b44720e4"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_fractions_HC_terrace_1981_82_buf_5km.csv",
+   "bytes": 19629,
+   "sha256": "05c588214f0aec855ffa3235284ed58216b7fe4678e616b27b6130a502cfabb7"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_site_comparison_5km.csv",
+   "bytes": 317,
+   "sha256": "99d0b2202e067818740ffb6de1efb2bd3cf4e9890140a516c46d0e17babde03e"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_transitions_CP_rooftop_2018_2324_5km_1985_2018.csv",
+   "bytes": 1110,
+   "sha256": "d7cd0ea2bc25a06d9e25f9e44dd6d4a6a244b511871099cec2f359209361c9bd"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_transitions_CP_rooftop_2018_2324_5km_1985_2024.csv",
+   "bytes": 961,
+   "sha256": "7cdd0edcaca776d80c279ab24cfa0c26c268a9c431f1bc83dfcd1cf584776562"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_transitions_CP_rooftop_2018_2324_5km_2018_2024.csv",
+   "bytes": 872,
+   "sha256": "ab94ed3dc45b6f36869e6dcdfdca804c44d6063f117125814d61e1c93efaa0ba"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_transitions_HC_terrace_1981_82_5km_1985_2018.csv",
+   "bytes": 1763,
+   "sha256": "e01033fa16dc9b70882231f19e4d09c05f1a197153fc72dc2ac4896f8043e1a5"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_transitions_HC_terrace_1981_82_5km_1985_2024.csv",
+   "bytes": 1721,
+   "sha256": "a575fecfe0d4ba359b48f178f698544bb5960e7e8df63b1fdefbbc140b1b124e"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mapbiomas_transitions_HC_terrace_1981_82_5km_2018_2024.csv",
+   "bytes": 1415,
+   "sha256": "60a0e4867eda7aebb72368302c5c6c26b7215fe6aac2338f047de7adc9aa934f"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mcd12q2_v061_grass_median_2001_2024.csv",
+   "bytes": 33628,
+   "sha256": "c67f62ad31878dbc1c467ac0995ffbd5473e35a79e83b24bd9c38fdbb2dd304e"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mcd12q2_v061_grass_median_2001_2024_noQA.csv",
+   "bytes": 24367,
+   "sha256": "fd34b2f8749309d29fa385154f368478455cb9342a5ac9675f85e36ae0413b6b"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_allveg_ann_10_25km_2000_2024.csv",
+   "bytes": 20789,
+   "sha256": "dfa3fe759982cbdf10e895c8071250ec291115acb4a5f6c68a520822cbb0ccde"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_allveg_buf_10km_2000_2024.csv",
+   "bytes": 19662,
+   "sha256": "4ed675e52a876313775d978baec2badab63d38c2e8a9242793e00a70ee7a84bc"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_allveg_buf_1km_2000_2024.csv",
+   "bytes": 8037,
+   "sha256": "ab01e8c74b820f25b8d324c0ce41409ce65e3afcae40f3e150d4ec664be85790"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_allveg_buf_2km_2000_2024.csv",
+   "bytes": 8037,
+   "sha256": "ab01e8c74b820f25b8d324c0ce41409ce65e3afcae40f3e150d4ec664be85790"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_allveg_buf_5km_2000_2024.csv",
+   "bytes": 18886,
+   "sha256": "8291ad377f03e1d1402170543ac0565de29ffb5ba2c5c206fdaac7d27f14f905"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_grass_ann_10_25km_2000_2024.csv",
+   "bytes": 20249,
+   "sha256": "fac17a323637fc701045346984cdf5aba32eb01e87c6fa8444cc139eb17f5cb0"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_grass_ann_10_25km_share25.csv",
+   "bytes": 20330,
+   "sha256": "b0d84f70c7dab2f399d6e11336464b8d7fadcdc7980cf74e60a1a3ebd12d2eba"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_grass_ann_10_25km_share75.csv",
+   "bytes": 20227,
+   "sha256": "a9665505b323fbb58d2452e2d657a1844c50d1c7c6e4c071fdf2e3c65910f0cc"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_grass_buf_10km_2000_2024.csv",
+   "bytes": 19570,
+   "sha256": "596ecbaaa717fb1bf85bd73d0ba32fb2a6a0d27f00034f49d7acd07c4a3aa00f"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_grass_buf_10km_share25.csv",
+   "bytes": 19595,
+   "sha256": "6ef3bdf6c5a7ed097b08b9a02333a451fbc7655f12ff2eb0337e54df0b9c1788"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_grass_buf_10km_share75.csv",
+   "bytes": 18730,
+   "sha256": "eb3dea83db4a96708e8ea477153f88a7108932c82732a01c76f1b26f1cc94dbd"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_grass_buf_1km_2000_2024.csv",
+   "bytes": 8037,
+   "sha256": "ab01e8c74b820f25b8d324c0ce41409ce65e3afcae40f3e150d4ec664be85790"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_grass_buf_2km_2000_2024.csv",
+   "bytes": 8037,
+   "sha256": "ab01e8c74b820f25b8d324c0ce41409ce65e3afcae40f3e150d4ec664be85790"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_HC_grass_buf_5km_2000_2024.csv",
+   "bytes": 18601,
+   "sha256": "818725e6317778618d0e0e66f2d913ec991f4f7f373473fdd0a851477e98ea3b"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_allveg_ann_10_25km_2000_2024.csv",
+   "bytes": 20776,
+   "sha256": "04a85ed826ddb19087a8159293f29fb0f41e438741577498cda42dd8fece4ded"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_allveg_buf_10km_2000_2024.csv",
+   "bytes": 19628,
+   "sha256": "edeaf47c58adbd7c14eec7e20f1fa09421230c5a222eca053f3a8bb5fd8abf88"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_allveg_buf_1km_2000_2024.csv",
+   "bytes": 12530,
+   "sha256": "11ca73ff11c3cc178216a00527a4f7376a54298d3c192a2596fff4919a7a6adc"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_allveg_buf_2km_2000_2024.csv",
+   "bytes": 11879,
+   "sha256": "a76f9be58671887c5585418d688dcdba52c3c79cee60e2824de1ec51c5f391d9"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_allveg_buf_5km_2000_2024.csv",
+   "bytes": 18438,
+   "sha256": "514fa2611b48d4ad6b2e572ee7dfa419729608e3a82ed482e35b3c9955df613c"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_grass_ann_10_25km_2000_2024.csv",
+   "bytes": 20239,
+   "sha256": "637d09379257ef24dc612bb074de750085a1127c2951423ca4cee4448eb4bc00"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_grass_ann_10_25km_share25.csv",
+   "bytes": 20337,
+   "sha256": "a77916ec2307bb1aca779117042c47b8ae06a1958d54145f82b98d67065550b1"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_grass_ann_10_25km_share75.csv",
+   "bytes": 20200,
+   "sha256": "58e95128dc983be42bdbc895cc171029d7aea4139d52c30ec391cb3b9e8cfb7b"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_grass_buf_10km_2000_2024.csv",
+   "bytes": 19633,
+   "sha256": "7c379fbaf6c938e7398761528718a5a76b8da357174344db546839adfb2a657a"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_grass_buf_10km_share25.csv",
+   "bytes": 19588,
+   "sha256": "827e0f2ece4c6279af5dc258543541cc4c01f54b9dbb6da4a272c16bcd0fe1b4"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_grass_buf_10km_share75.csv",
+   "bytes": 19447,
+   "sha256": "10879314c404bf979b07fc98dc6cc4fb2911c2e16a5f1050ad3c904211a403b0"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_grass_buf_1km_2000_2024.csv",
+   "bytes": 8037,
+   "sha256": "ab01e8c74b820f25b8d324c0ce41409ce65e3afcae40f3e150d4ec664be85790"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_grass_buf_2km_2000_2024.csv",
+   "bytes": 8037,
+   "sha256": "ab01e8c74b820f25b8d324c0ce41409ce65e3afcae40f3e150d4ec664be85790"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_evi_UFPR_grass_buf_5km_2000_2024.csv",
+   "bytes": 17854,
+   "sha256": "e781bb5f016a98b1f2559343fd1860eeac40fe095f71f04391ed6b5775ae7a21"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/mod13q1_pixel_counts_by_series.csv",
+   "bytes": 1287,
+   "sha256": "4e91d250f55a964d456162ca5763e199a6200108d25d989c0cea98622c781e60"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/phenology_mask_share_sensitivity_campaign_years.csv",
+   "bytes": 3463,
+   "sha256": "03f60124ea9e10af07e890d27ff87cef85be29dd5bcecb3283463fd9a820e1d9"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/phenology_mask_share_sensitivity_medians.csv",
+   "bytes": 1015,
+   "sha256": "079abd104f5ed1bacd7746841d26b88669c2d32697fa7629a4571d6e67cd7b81"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/phenology_metrics_mod13q1.csv",
+   "bytes": 50611,
+   "sha256": "045246dd16da2f41866f0f28438bf8e40f7f3c112535439b8632da528daaf573"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/primary_ring.json",
+   "bytes": 186,
+   "sha256": "ced95888d329ce4afb2a4cfbae14c70ccb2b2380399d89a9203535f28246c367"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/provenance_log.csv",
+   "bytes": 55196,
+   "sha256": "d2da061f5eaa85835ebf7cf4ffd4a0a270aef80b9a6f1fe3ea759158e0ad304b"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/ring_areas.csv",
+   "bytes": 573,
+   "sha256": "cea88cb28c8cc2f0f67c4c52d2cd38a71155506c1219339eb6994c8b8f09aeb5"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/roni_long.csv",
+   "bytes": 15359,
+   "sha256": "37dacbf299dcdc43809402bd9093286e9a9d95f2dbff13413d53a66cec230d83"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_HC_allland_1km_buf_1km_hirst_2018.csv",
+   "bytes": 2237,
+   "sha256": "4e58b2dc3e98dabb11e56f8a67da2adce2fe8ae24becc001810dc7b2df7ee0c5"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_HC_allland_1km_buf_1km_hirst_2023_24.csv",
+   "bytes": 3344,
+   "sha256": "2c49afa7bf755ca20f13d3732df1bff38d7ae61ce049aaec71c3a0caf3cb60b9"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_HC_grass_buf_1km_hirst_2018.csv",
+   "bytes": 1328,
+   "sha256": "ca99b0eac61d76d56497782043379754351742bb263905e0dc0cfad0228ade97"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_HC_grass_buf_1km_hirst_2023_24.csv",
+   "bytes": 1917,
+   "sha256": "eee091ae4e341567d438734cd0867c8bdefb4cedf86c9df7a923de2450a29686"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_HC_grass_buf_5km_hirst_2018.csv",
+   "bytes": 2439,
+   "sha256": "b8949abbba38e3fb4822806866946094e077943eae30ecd1b783adc500fdda6c"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_HC_grass_buf_5km_hirst_2023_24.csv",
+   "bytes": 4028,
+   "sha256": "9fdc4293c4278658d3e4d62a680e0fd2a95dc1da63ea585b3a2dcfcbd2f0a56f"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_UFPR_allland_1km_buf_1km_hirst_2018.csv",
+   "bytes": 2233,
+   "sha256": "b1e4cb60898c7798996d1b0f4286d20d14482965807166bef461522de0fee04c"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_UFPR_allland_1km_buf_1km_hirst_2023_24.csv",
+   "bytes": 3311,
+   "sha256": "bdeaa6b4f4c85feee3feb3d38ff63938145bb7d9064ad7ff46150c14bdd7a517"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_UFPR_grass_buf_1km_hirst_2018.csv",
+   "bytes": 1328,
+   "sha256": "ca99b0eac61d76d56497782043379754351742bb263905e0dc0cfad0228ade97"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_UFPR_grass_buf_1km_hirst_2023_24.csv",
+   "bytes": 1917,
+   "sha256": "eee091ae4e341567d438734cd0867c8bdefb4cedf86c9df7a923de2450a29686"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_UFPR_grass_buf_5km_hirst_2018.csv",
+   "bytes": 2159,
+   "sha256": "5497ff4ae461c290cb4b17c2494547a4ab9eaa4e4e343d102a165f3a7f58ef27"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_UFPR_grass_buf_5km_hirst_2023_24.csv",
+   "bytes": 3166,
+   "sha256": "288a861e6fe4bb7093ce4d2a8b34195a2fd8ad2158a71ed85f6f1f241a23237a"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_evi_monthly_medians.csv",
+   "bytes": 15078,
+   "sha256": "e50ca664710d76f5dc9b1dd4afe03a9b9d72792e4ddfb38fc4f6bd9393143dc7"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s2_scene_counts_by_halfyear.csv",
+   "bytes": 366,
+   "sha256": "1b38eaf9b866233c04d3588a1ffe716c28354b39f25c4ddab195ff505a549c9a"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s5p_no2_monthly_HC_buf_1km_2018_2024.csv",
+   "bytes": 2939,
+   "sha256": "6c8778e7defd5c691d643723c3359f908c58a8e9828876404138314ee190efe6"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s5p_no2_monthly_HC_buf_5km_2018_2024.csv",
+   "bytes": 2945,
+   "sha256": "25c86840974aaf150dbbdf98507454f00277c5d7dbc7549843afc8ace780aca0"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s5p_no2_monthly_UFPR_buf_1km_2018_2024.csv",
+   "bytes": 2936,
+   "sha256": "63488a09e2cc97852bf622de39edd0c83114ea80414ca0798c464070f35998bd"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/s5p_no2_monthly_UFPR_buf_5km_2018_2024.csv",
+   "bytes": 2946,
+   "sha256": "cf80540886b6a6d51476c482973be4d0f08b2219e978b3b9d9ff2c42bfccbf1c"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/sites_used.csv",
+   "bytes": 476,
+   "sha256": "438d52c422750551c06d9fe4211751d57ed62178db7a2cdec6d39af66f49724d"
+  },
+  {
+   "file": "data/earth_engine_outputs/environmental_context/thermal_time_from_1Jul_1991_2024.csv",
+   "bytes": 17072,
+   "sha256": "3005f18abb9a5b390bb6c5b27df1873407bc9b94d5930d4ff866e481dcd426d6"
+  },
+  {
+   "file": "data/earth_engine_outputs/native_grid_check/CHECK_SUMMARY.csv",
+   "bytes": 3114,
+   "sha256": "4cbf9267b23df9e5341be623577d7a2ebad7fdea43f72100ee9f06cda9e94578"
+  },
+  {
+   "file": "data/earth_engine_outputs/native_grid_check/figure_s1_image_identifiers.csv",
+   "bytes": 554,
+   "sha256": "f7c25d2078929cabfbf6fa98ba0ccdc7fc63d45ccc068f5c3d725e796c283b0a"
+  },
+  {
+   "file": "data/earth_engine_outputs/native_grid_check/grid_and_collection.csv",
+   "bytes": 432,
+   "sha256": "ce4e4bbabaa003893125a599c9d3ad321f90bed8c2e790e51f25328ad43b3cf6"
+  },
+  {
+   "file": "data/earth_engine_outputs/native_grid_check/landcover_rings_native_grid.csv",
+   "bytes": 133511,
+   "sha256": "ff64bb6fade5aa283a07188c5d5924c3e6082939afaa6bc73ff9ec9e5ec04ce4"
+  },
+  {
+   "file": "data/earth_engine_outputs/native_grid_check/s5p_no2_valid_observations_by_month.csv",
+   "bytes": 22754,
+   "sha256": "f101bed782e252fc1d14a424ddd32ab491bddd5c11ca34eb1482e3eb1fe0792c"
+  },
+  {
+   "file": "data/earth_engine_outputs/native_grid_check/transitions_5km_1985_2024_native_grid.csv",
+   "bytes": 2232,
+   "sha256": "be342e5d577a3f80040b3c0c0c528b67c7927c541567d5a707d33e23894e556c"
+  },
+  {
+   "file": "data/earth_engine_outputs/near_field/provenance_log.csv",
+   "bytes": 2632,
+   "sha256": "c0df5c742577be9cef4420a7041f82399a4af207d53bbf4c8ab535878f100b67"
+  },
+  {
+   "file": "data/earth_engine_outputs/near_field/s2_nearfield_date_coverage.csv",
+   "bytes": 812,
+   "sha256": "e2e0201a3ba25f08fb74d7627ad49a0576c88e6c6a649010dd03d54e144e7698"
+  },
+  {
+   "file": "data/earth_engine_outputs/near_field/s2_nearfield_monthly.csv",
+   "bytes": 9647,
+   "sha256": "4dee851b2ba8e269165faddeea8ceddff4f84bb207ec5412d783a4271cdde107"
+  },
+  {
+   "file": "data/earth_engine_outputs/near_field/s2_nearfield_monthly_layer_sensitivity.csv",
+   "bytes": 4251,
+   "sha256": "96d36a6a29270de288e4f4977dfcf6f10d828373ccf5118b447430d335b9d475"
+  },
+  {
+   "file": "data/earth_engine_outputs/near_field/s2_nearfield_per_scene.csv",
+   "bytes": 34421,
+   "sha256": "af036ffc7739f998b51f43c1111e2f48a78369707703e1f8fa7fd9ef30e452fe"
+  },
+  {
+   "file": "data/earth_engine_outputs/near_field/s2_nearfield_phase.csv",
+   "bytes": 1302,
+   "sha256": "22c6a1a30204c3bce5d834c2c1c62e6906904a40c61fe77750281d5f32e5daa1"
+  },
+  {
+   "file": "data/earth_engine_outputs/near_field/s2_nearfield_phase_layer_sensitivity.csv",
+   "bytes": 933,
+   "sha256": "b53d391cd6b1e61b953e8edaa49be949454d30e0bd9ca2d60e0085c38d90101b"
+  },
+  {
+   "file": "data/earth_engine_outputs/near_field/s2_nearfield_pixel_counts.csv",
+   "bytes": 294,
+   "sha256": "ff173b78023c725467169e34ec80d85bb3a3081f737eb5d4123990e7b41ec377"
+  },
+  {
+   "file": "data/earth_engine_outputs/near_field/s2_nearfield_scene_inventory.csv",
+   "bytes": 192,
+   "sha256": "a4220f59e3f88825e7640b5b2a8e8ea166cb15dc518d35a465755fafbd0726f4"
+  },
+  {
+   "file": "data/figures/figure_data.json",
+   "bytes": 771662,
+   "sha256": "b63b790df2a023e4e893d3e618117ae7bc416516feda87df385052a8dc85a003"
+  },
+  {
+   "file": "data/figures/roni_1980_2025.csv",
+   "bytes": 9238,
+   "sha256": "5139a1aa15f5be6cc59ccfdd812319641180d64183777152db8b037a4cee36cc"
+  },
+  {
+   "file": "data/health/asthma_admissions_curitiba_monthly_2023_2024.csv",
+   "bytes": 2581,
+   "sha256": "2f4ee6d34b8caa2656935372a540ee2cffc4335abf1166d7d87a20579bce2f57"
+  },
+  {
+   "file": "data/maps/august_images/mss_HC_19810803_236078_toa_60m.tif",
+   "bytes": 45977,
+   "sha256": "09a2ea1d5af17d1af7af86f07ef793f2056cf4054d1ac346745cae31a37eea95"
+  },
+  {
+   "file": "data/maps/august_images/mss_HC_19810804_237078_toa_60m.tif",
+   "bytes": 45565,
+   "sha256": "6bb9e2e9c32a0c4578a87344e937ab29417692bceef9aff2eab953e6fff637be"
+  },
+  {
+   "file": "data/maps/august_images/s2_UFPR_20180808_toa_10m.tif",
+   "bytes": 599870,
+   "sha256": "452f8eb7174c1c7ffc37ebb37079e520ab5ca73d9ccd70b296e379e38ed6943a"
+  },
+  {
+   "file": "data/maps/august_images/s2_UFPR_20230817_toa_10m.tif",
+   "bytes": 594262,
+   "sha256": "9923382552195c66f440a5fcf09d9723ffa432b88cafbcbe4c3a400b068d339b"
+  },
+  {
+   "file": "data/maps/ibge_pr/PR_Municipios_2024.dbf",
+   "bytes": 205600,
+   "sha256": "92b1f051dba0f1692b1e2fef29037202ce77cfbdfdd56382fe2f1595539cce47"
+  },
+  {
+   "file": "data/maps/ibge_pr/PR_Municipios_2024.prj",
+   "bytes": 151,
+   "sha256": "b7fe68a2eb827ea974a1a995a73676e095a366b383a10a66c7498300d1c58153"
+  },
+  {
+   "file": "data/maps/ibge_pr/PR_Municipios_2024.shp",
+   "bytes": 6646232,
+   "sha256": "6555706f94e49ea50aedbd3da21f25f6fee37bfe4cfbb648fceff16e7f90ebd1"
+  },
+  {
+   "file": "data/maps/ibge_pr/PR_Municipios_2024.shx",
+   "bytes": 3292,
+   "sha256": "c4436e3f745f069c20094b9fa020f37150d5d787102ce2ceed6c794e4d1b2b64"
+  },
+  {
+   "file": "data/maps/municipal_tables/table_s1_areas_by_code.csv",
+   "bytes": 43285,
+   "sha256": "1dddc24b83ae8a4045e1c391af518eb42fcd37f6e74304d259a855931c71a775"
+  },
+  {
+   "file": "data/maps/municipal_tables/table_s1_groups_all_years.csv",
+   "bytes": 2905,
+   "sha256": "48e668f9f67c3faae175982f72be3848860ca823afd3807083c374f7b0688f18"
+  },
+  {
+   "file": "data/maps/natural_earth/README_natural_earth.md",
+   "bytes": 549,
+   "sha256": "5f11eda464c24ccdae463b70c81eab1571f17423027aaea83372d98429dfed53"
+  },
+  {
+   "file": "data/maps/natural_earth/ne_10m_states_brazil.geojson",
+   "bytes": 872044,
+   "sha256": "a009a7263d56be845df04a5c9b3ce3b7be8bd5a5842da7beff7d780325e02998"
+  },
+  {
+   "file": "data/maps/natural_earth/ne_50m_countries_south_america.geojson",
+   "bytes": 285664,
+   "sha256": "ff77fe9c59ba5d701413fe3cdaaf11abc5685b7af515d1d72102d97f0e59aa48"
+  },
+  {
+   "file": "data/maps/rasters/curitiba_boundary_ibge.geojson",
+   "bytes": 72754,
+   "sha256": "78471db3d4c130cbada84c3dc4d8626b3e7da8036bdf64901d4780e9219b8e21"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_10m/mapbiomas_10m_c4_2018_HC_5km.tif",
+   "bytes": 31764,
+   "sha256": "0a21dc21ebedaef87253272e6d28e119443d8bad7069ab2631e1d8d1f0872be3"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_10m/mapbiomas_10m_c4_2018_UFPR_5km.tif",
+   "bytes": 24148,
+   "sha256": "8219d2e5b23b2846260098d505452c22914bef7855a899ca0b60f246864d6313"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_10m/mapbiomas_10m_c4_2021_HC_5km.tif",
+   "bytes": 30628,
+   "sha256": "0371d9edf286548872ee68a6d282d92484163523110b51ed35b298efff506bc4"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_10m/mapbiomas_10m_c4_2021_UFPR_5km.tif",
+   "bytes": 23299,
+   "sha256": "39f83d6066d5ef2ef137c16ab8041a981fa1341cd8bd85863fb2d98f1a8c2a6d"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_10m/mapbiomas_10m_c4_2024_HC_5km.tif",
+   "bytes": 29576,
+   "sha256": "c13863a872b1796c9164e3eedc542e62e6ecb8615c0bb7c876b23a89dcd25e4f"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_10m/mapbiomas_10m_c4_2024_UFPR_5km.tif",
+   "bytes": 22935,
+   "sha256": "7527900832906fd78645c0c90b9285658305292d3f75b899caac2f5236d3da4b"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_10m/mapbiomas_10m_c4_2024_curitiba_areas.csv",
+   "bytes": 365,
+   "sha256": "f405e8af0e9984243d4bfad457719165c25d8a00cc6089acf396a7c342f262c4"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_10m/mapbiomas_10m_c4_2024_curitiba_ibge.tif",
+   "bytes": 213214,
+   "sha256": "fa135d1e95f2106eed22f52ba27eeebc1f3a45e87df7ed1fa14ae1746378137b"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_10m/mapbiomas_10m_c4_2024_fig1c_box.tif",
+   "bytes": 664900,
+   "sha256": "4603fd626842dff13abcfae685d01dc8d2d621fc4d7d5f220f41c2dd803f083d"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_10m/provenance_log.csv",
+   "bytes": 10303,
+   "sha256": "8f308668c0a83f88f49cb8e114c2773c1a805ce8a761f32a248b15b8d2d1d227"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_c11_2024_HC_5km.tif",
+   "bytes": 3623,
+   "sha256": "c2e0243518fad3e4938a237a0f49a1f950591536e98bde63437a2fa5449a6e78"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_c11_2024_UFPR_5km.tif",
+   "bytes": 2659,
+   "sha256": "0b7cd6e720d2cc3e648c252e68368df034ac7de81515ac95b2c7cf6954af9e95"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_c11_curitiba_1985_ibge.tif",
+   "bytes": 51835,
+   "sha256": "91f756ea1743c67aeca6a5d8f472a98d2b91cba04248a98faf7dcee6a71e6bb1"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_c11_curitiba_1995_ibge.tif",
+   "bytes": 42172,
+   "sha256": "d10a72fb606588de97aa6db8fcbcdc3a2b8a38b9bfdab81a4aeed6e97687616f"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_c11_curitiba_2005_ibge.tif",
+   "bytes": 38714,
+   "sha256": "aa7e3768fc2fec44e5e79f756710453f6e19adf0f2452bb85b72bef0eba84df5"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_c11_curitiba_2006_ibge.tif",
+   "bytes": 38896,
+   "sha256": "2ba7217011debc52282cbf79744579c87bc19ece9a49946cc928b61930e03c7a"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_c11_curitiba_2015_ibge.tif",
+   "bytes": 38321,
+   "sha256": "51f958a3d895b67f883200177267ad25329d1463af287ec37c68e818e65f2df1"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_c11_curitiba_2022_ibge.tif",
+   "bytes": 36459,
+   "sha256": "42cd2cc151cfe6dd965ded86df059e4d13299687689d1fcf797fc1b26d35e49f"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_c11_curitiba_2024_ibge.tif",
+   "bytes": 35187,
+   "sha256": "d9af53283a9d96df331dd02126327ec07e9ecec0d0ffe451a6c54d9892392983"
+  },
+  {
+   "file": "data/maps/rasters/mapbiomas_c11_sitebox_2024.tif",
+   "bytes": 489514,
+   "sha256": "121f40e22510eddc46c0b9efb59de764ce4c247266a6dcc0a3d4d19c01d1a34d"
+  },
+  {
+   "file": "data/maps/rasters/provenance_log_maps_export.csv",
+   "bytes": 3672,
+   "sha256": "df19552fb5d60abb72f51592271e9e8d7330a072e04029673f489ea4a9f629d7"
+  },
+  {
+   "file": "data/maps/rasters/s2_2023_24_nearfield_HC_5km.tif",
+   "bytes": 126945,
+   "sha256": "5b5adcd4115a7b79ec2d0284725a7d16d9b8506ef339b5410b2ae638ab283638"
+  },
+  {
+   "file": "data/maps/rasters/s2_2023_24_nearfield_UFPR_5km.tif",
+   "bytes": 126212,
+   "sha256": "5cdbef13afa8d8167be9ec6bab410fb069037583ede649a84b9c4e953f9cfd44"
+  },
+  {
+   "file": "data/maps/rasters/s2_2023_24_p90evi_HC_5km.tif",
+   "bytes": 2331411,
+   "sha256": "34d389db061ae1724e35158ff527a5bffe37b1f0de7eb8b346b5cc16dff2a2ba"
+  },
+  {
+   "file": "data/maps/rasters/s2_2023_24_p90evi_UFPR_5km.tif",
+   "bytes": 2320208,
+   "sha256": "076e09730d70330e493c781f4037dd42474a8ccaff89e4accec6bc20900d9bd0"
+  },
+  {
+   "file": "data/maps/rasters/worldcover_v200_2021_HC_5km.tif",
+   "bytes": 95185,
+   "sha256": "b2e8b32fff3b134983c0d0920fef0c9569c3dae09e474915f079187537e3acc3"
+  },
+  {
+   "file": "data/maps/rasters/worldcover_v200_2021_UFPR_5km.tif",
+   "bytes": 82397,
+   "sha256": "181cabbc3a01ed2f03311d69d10933b8514c2d83298ff76bf334c14a85620b1e"
+  },
+  {
+   "file": "data/pollen/durham_1981_1982_half_months_read_from_figure.csv",
+   "bytes": 3540,
+   "sha256": "e667b8f4023f9d9f7e08662460fa38d799c2beaaa9be78964711c00536bb52df"
+  },
+  {
+   "file": "data/pollen/poaceae_hirst_2018_read_from_figure.csv",
+   "bytes": 1633,
+   "sha256": "cdadb414407e843ab3c5b0ce1e52019466273f3694541163f36ad0afd654221a"
+  },
+  {
+   "file": "data/pollen/poaceae_hirst_2023_2024_monthly_means.csv",
+   "bytes": 1189,
+   "sha256": "5080ab4957005a2df45245e417d1d9659df67cd62b5a0c01d62c77f715cbeb98"
+  },
+  {
+   "file": "data/stations/dados_83842_D_1980-01-01_2021-07-24.csv",
+   "bytes": 727459,
+   "sha256": "c158d0a444b58a71fd7a0cd67a3aaad45e565beacfa8e2cd0c6f272ebb2c2a34"
+  },
+  {
+   "file": "data/stations/inmet_83842_monthly_1980_2021.csv",
+   "bytes": 147727,
+   "sha256": "a83a06439929e1ace1c9d5aa73ff3d26e36101c856ef02a985c01db2b9c8dd85"
+  },
+  {
+   "file": "data/stations/inmet_daily_all_stations.csv",
+   "bytes": 1975321,
+   "sha256": "5b99e79b5a40d7b715e1f560f4117ae8ed24b976db46a11396af34f837747bab"
+  },
+  {
+   "file": "data/stations/inmet_daily_all_stations_hours_on_air_temperature.csv",
+   "bytes": 1638998,
+   "sha256": "65061329469aaf8193b66004ab03a40700ba953d2632dd8d96d428cb70875989"
+  },
+  {
+   "file": "data/stations/inmet_station_metadata.csv",
+   "bytes": 9738,
+   "sha256": "42a16121b7e5492866ba035fd7942aea1424b55673b7f45d399cfe466381c5d6"
+  },
+  {
+   "file": "data/stations/inmet_stations_colab_provenance_log.csv",
+   "bytes": 2328,
+   "sha256": "c32a391bda52bc30d063991d599aca83841922415561be29309b0f8cece5e890"
+  },
+  {
+   "file": "data/stations/inmet_zip_inventory.csv",
+   "bytes": 4577,
+   "sha256": "db9747a2dbcb33a86d2424cd53c3a5b886025fa8ac9549986f05b81a5675217b"
+  },
+  {
+   "file": "expected_values.csv",
+   "bytes": 9634,
+   "sha256": "7807397fc107967ae27e9b24a9c511740609b6979b1431fd2bfd366fb06d13f8"
+  },
+  {
+   "file": "figures_code/figstyle.py",
+   "bytes": 6037,
+   "sha256": "191facba2b0f69ccd4ec804c8d22e4cfbd69ee70888e2851beed7cf7a7259d6f"
+  },
+  {
+   "file": "figures_code/make_all_figures.py",
+   "bytes": 2221,
+   "sha256": "7093497bfc9b912b60afee0041163efd220aa3d863145be7c94f95b859a6b296"
+  },
+  {
+   "file": "figures_code/make_figure1_study_area.py",
+   "bytes": 20547,
+   "sha256": "25af21923083d929796de1eb0c62eb0a2f2e12e7f09f52583df19957a0fa2076"
+  },
+  {
+   "file": "figures_code/make_figure2_analytical_design.py",
+   "bytes": 13658,
+   "sha256": "8369aa7479a572a4a41b3f6bd20a988af5bb71bfea450c792002c6a2eea07e93"
+  },
+  {
+   "file": "figures_code/make_figure3_three_campaigns.py",
+   "bytes": 12277,
+   "sha256": "8f445f6f2aabc97fe831dda0c75baeace8702f2c684857a1541bd4894ae8f874"
+  },
+  {
+   "file": "figures_code/make_figure4_landscape_change.py",
+   "bytes": 6716,
+   "sha256": "98667eb0f8755e5111bc0f0c549cbadae23fc5798ce5204648b512fee1980c7c"
+  },
+  {
+   "file": "figures_code/make_figure5_pollen_and_admissions.py",
+   "bytes": 12693,
+   "sha256": "1d8c2fa1dbbfddf02c5c7abd470ff08ad6e058fc45ecaca35b699e0c45c0b421"
+  },
+  {
+   "file": "figures_code/make_figureS1_sites.py",
+   "bytes": 10493,
+   "sha256": "24eeca55ca537f6c68e08740ec884f4f6f83503e4a92bba8376380147fcb9304"
+  },
+  {
+   "file": "figures_code/make_supplementary_figures_S2_S10.py",
+   "bytes": 48046,
+   "sha256": "e6dfef62aa79b05d77db2636ef2f0a8b6588a5c5e7c2ad488ba9bac271b8610b"
+  },
+  {
+   "file": "figures_code/maplib.py",
+   "bytes": 10431,
+   "sha256": "59ac1d0e09c8eb8ceb21a98f507dcb42f72eb54e79f38d0f43b4e49aba42bee8"
+  },
+  {
+   "file": "figures_code/pollen_glyphs.py",
+   "bytes": 10771,
+   "sha256": "877bbc3cf5b02e37bf81fb594e105a91886ba6286eaabd576bc6f77548454f47"
+  },
+  {
+   "file": "figures_code/raster_io.py",
+   "bytes": 1063,
+   "sha256": "26bbcf753de2c9a595221c052e285d584b3b93630046ff9e10cf7fa1c3482ca2"
+  },
+  {
+   "file": "figures_code/sites_and_stations.py",
+   "bytes": 913,
+   "sha256": "842211e1edd7774aae94553e1597359850f51838a7108d557ed36a1689ecbbe2"
+  },
+  {
+   "file": "health_extraction/SIH_curitiba_extraction_r28.R",
+   "bytes": 14814,
+   "sha256": "fc7d6076bc5975ce434fa22052b7af9c0cce0e987c08bf5f026073d496c439b4"
+  },
+  {
+   "file": "licences/Caveat_OFL-1.1.txt",
+   "bytes": 4384,
+   "sha256": "163a2b400e16916ad3196296c946c526d0efce6baf22a2164269ffc62fb9f671"
+  },
+  {
+   "file": "licences/Lexend_OFL-1.1.txt",
+   "bytes": 4384,
+   "sha256": "cdfed8f91b0660b004befb744757918b7c7d40dc2201b6c6d0a86b2fab9408f8"
+  },
+  {
+   "file": "notebooks/INMET_stations_colab.ipynb",
+   "bytes": 23336,
+   "sha256": "3380ca60aaeb168aaf8eb102fb2c0ff49774d5cd4454ea799c5345e8955d3e96"
+  },
+  {
+   "file": "notebooks/INMET_stations_colab_src.py",
+   "bytes": 19767,
+   "sha256": "5a0b007655a4e4bf26643386f062aadfe5137be2fd2e70bbbd389683ea95e964"
+  },
+  {
+   "file": "notebooks/Land_cover_native_grid_check_colab.ipynb",
+   "bytes": 30246,
+   "sha256": "d87e34e99e5da079ad90be7d3ad7ad8bd876db3b2781435f4e84777e928a9baa"
+  },
+  {
+   "file": "notebooks/Land_cover_native_grid_check_colab_src.py",
+   "bytes": 25319,
+   "sha256": "055b7e592f2cc163cf225191321c90d4686977abbaf8d613c71b6f3403713f66"
+  },
+  {
+   "file": "notebooks/Land_cover_rasters_and_Table_S1_colab.ipynb",
+   "bytes": 27569,
+   "sha256": "f673c766672eea025b5923beefb79f11e7400c4eca3c0f2766450542c2d36c4a"
+  },
+  {
+   "file": "notebooks/Land_cover_rasters_and_Table_S1_colab_src.py",
+   "bytes": 23679,
+   "sha256": "a0336b7cb0b7f66f04e466389e75ab4574ef4347e0c3f060ea09f6cb7f3be7a2"
+  },
+  {
+   "file": "notebooks/Phase1_environmental_context.ipynb",
+   "bytes": 165713,
+   "sha256": "de0eb3df77f66787d3876ffbac9b051e8dc97aa05b24ecd450879b7b8f1ed434"
+  },
+  {
+   "file": "notebooks/Phase1_environmental_context_src.py",
+   "bytes": 141382,
+   "sha256": "8e0a63974af37ed089b5b27046509f9846587b2d31f365b505de30a6bc2c5691"
+  },
+  {
+   "file": "notebooks/Sentinel2_nearfield_greenness_colab_r29.ipynb",
+   "bytes": 38437,
+   "sha256": "249b0a72bc72361c088b3a6070b649232552394277ec080787ac1ef3aee158c3"
+  },
+  {
+   "file": "notebooks/Sentinel2_nearfield_greenness_colab_r29_src.py",
+   "bytes": 32532,
+   "sha256": "73ebe2d2463d7566c5783bfcf2064ff043606585867ea0730c84c31461896cc7"
+  },
+  {
+   "file": "requirements-lock.txt",
+   "bytes": 406,
+   "sha256": "e83cdb81cb970be9f0bfdee684eff99140286fefe25d4d0edc7f7118fadcff1a"
+  },
+  {
+   "file": "requirements.txt",
+   "bytes": 397,
+   "sha256": "7e2594db42aade281588ad94c708d1f5d2e752ed74889cee23d38e4363144e80"
+  },
+  {
+   "file": "results/CHECKS.csv",
+   "bytes": 10741,
+   "sha256": "c2234c54d7fb3503625052c48d363dd7c00a13277f3d69f4a5e13390f2b1570a"
+  },
+  {
+   "file": "results/logs/step1_pollen_counts.txt",
+   "bytes": 6777,
+   "sha256": "e3341b942017caa094488d5bf73407c334eb1ca43ee87a02a8ad657a1d2f85dd"
+  },
+  {
+   "file": "results/logs/step2_greenness_phenology.txt",
+   "bytes": 6722,
+   "sha256": "2ae5595c20815ae8466b79240684668c951a3d4fdfdfc02b95b64270ddd8c789"
+  },
+  {
+   "file": "results/logs/step3_land_cover_change.txt",
+   "bytes": 4014,
+   "sha256": "41cb20b4b3d3eca5dfeca36ccf8d2438f7029a45149bd4303064ded109e1d380"
+  },
+  {
+   "file": "results/logs/step4_station_83842.txt",
+   "bytes": 5461,
+   "sha256": "ff3faada02e31bc489fc1877abaa1051d719c6650764b20dfa535b4b7d3a1554"
+  },
+  {
+   "file": "results/logs/step5_hospital_admissions.txt",
+   "bytes": 1193,
+   "sha256": "716dfb15efab54363efe36099fb58333c42e43ea213660bce60a54434c584e80"
+  },
+  {
+   "file": "results/logs/step6_table_s2_stations.txt",
+   "bytes": 5805,
+   "sha256": "cebbc981d9016e675e04dcb1e304fafd7093b21f3261ca91ccff8afcbcc2f6cd"
+  },
+  {
+   "file": "results/logs/step7_nearfield_phase.txt",
+   "bytes": 5893,
+   "sha256": "4f3c5b5a65c86dd3e2218a7ce1702f2a593507315181f5cbd6bfbaf28d013095"
+  },
+  {
+   "file": "results/logs/step8_air_quality_and_figure_data.txt",
+   "bytes": 2535,
+   "sha256": "030406fd63d3e5237ccd5f5e72f8244326b451027c1094400c96b697d4bc67b6"
+  },
+  {
+   "file": "results/logs/step9_native_grid_and_tropomi_support.txt",
+   "bytes": 9609,
+   "sha256": "88a09698e351d45f1d0d0352e763ef698b65ee6b1b183af38e56fba90a5d401c"
+  },
+  {
+   "file": "results/step1/conversion_factor.csv",
+   "bytes": 239,
+   "sha256": "dbaff2a21072af01d7bd3bb66e15fc749cdb6884fec04575b25b5078e0247c1b"
+  },
+  {
+   "file": "results/step1/high_against_other_months.csv",
+   "bytes": 1183,
+   "sha256": "20700a957abbd20ec54fc1c9dacae3d6b0fc81f891b5e3dcf3d5f6feb3a4585a"
+  },
+  {
+   "file": "results/step1/month_comparisons.csv",
+   "bytes": 196,
+   "sha256": "a10a228fa989ec7727102c1183c45456b235b0ed5e0f07e66b6fc248069b386f"
+  },
+  {
+   "file": "results/step1/monthly_counts_and_intervals.csv",
+   "bytes": 492,
+   "sha256": "ac0bce307ca22f6d7dda70efb31ce0edd3175aa0b67631c3f26d54fa998e9d72"
+  },
+  {
+   "file": "results/step1/possible_counts_per_month.csv",
+   "bytes": 2282,
+   "sha256": "8c2cf9d80f0d64b6af9f266d3148b250671568ea28aa3bdc1cddc30a1cc17694"
+  },
+  {
+   "file": "results/step2/check_against_notebook.csv",
+   "bytes": 173,
+   "sha256": "e539c42b09e618ea40be8682a0fb17371edf29f3bd5ccd401821edacfe4ef39e"
+  },
+  {
+   "file": "results/step2/cycles_by_pollen_year.csv",
+   "bytes": 9037,
+   "sha256": "01aae190aaff87faad27424c9ace660860251492044ee619c56488428a419c96"
+  },
+  {
+   "file": "results/step2/medians_and_campaign_years.csv",
+   "bytes": 1456,
+   "sha256": "0f57a83be253a9012ac58db1ef33b3260634a578960138267ef4fd8f29fbc3ff"
+  },
+  {
+   "file": "results/step2/rule_tests.csv",
+   "bytes": 1151,
+   "sha256": "43516af1fbc1010a7191817b960d8c153d11bf8d1cf416ec5a0005c628a70421"
+  },
+  {
+   "file": "results/step2/smoothing_window_sensitivity.csv",
+   "bytes": 1046,
+   "sha256": "abd723272e301296fc972806d0a1817a50cf97bdccb42c21a3cda13b04eafb3e"
+  },
+  {
+   "file": "results/step3/grass_and_urban_shares.csv",
+   "bytes": 3780,
+   "sha256": "370501cdd39a8fc340e8d7fdcd101b3271bde9e6eabc864a1d98203ee316fa5c"
+  },
+  {
+   "file": "results/step3/largest_transitions_5km.csv",
+   "bytes": 1381,
+   "sha256": "4c7902d4274c7ea6d28f7c247d51e4126cc3c25a629a03be205a9331e0d72b75"
+  },
+  {
+   "file": "results/step4/era5land_HC_vs_station_83842_1981_82.csv",
+   "bytes": 1003,
+   "sha256": "5ac0198a59e5d765e19354af4cb972867a59e483610a0475a69a5ff66eb76b87"
+  },
+  {
+   "file": "results/step4/inmet_83842_driest_june_august_windows.csv",
+   "bytes": 193,
+   "sha256": "08cf7c8eaa4d5a941ea7b8131787b71eede5c93c314194d1e2cd121ee5549c41"
+  },
+  {
+   "file": "results/step4/inmet_83842_hot_days_sep_feb.csv",
+   "bytes": 1536,
+   "sha256": "825e37d18cd3cdc9efd531b3d07670f89199885f11505f7c3eceb65ca1cbb090"
+  },
+  {
+   "file": "results/step4/inmet_83842_monthly_1980_2021.csv",
+   "bytes": 151005,
+   "sha256": "9096c273d5df81440c520240078cf2c973431f411a4a96cf5aa287ecc6b340e0"
+  },
+  {
+   "file": "results/step4/inmet_83842_rain_windows_by_pollen_year.csv",
+   "bytes": 6061,
+   "sha256": "2bda12f6a0d4f96d7e592498fa3222cd05e937d0416c85ca67b22b8adfd0522c"
+  },
+  {
+   "file": "results/step4/inmet_83842_seasonal_campaign_years.csv",
+   "bytes": 2296,
+   "sha256": "c541c322bd432c0b160a9830fa24b86a3c3f6cbf0525ecaabcf51f402d714738"
+  },
+  {
+   "file": "results/step4/inmet_83842_thermal_time_by_pollen_year.csv",
+   "bytes": 3261,
+   "sha256": "abee5bc1de7d85be81092679ae492d2c534634666f3d6a02c5fcc0e5a58efd53"
+  },
+  {
+   "file": "results/step4/station_83842_summary.json",
+   "bytes": 5460,
+   "sha256": "90e49f4322d267d7b6cea51a97f30140654f22b59f98c3c40604d69961eb0841"
+  },
+  {
+   "file": "results/step5/admissions_rates.csv",
+   "bytes": 378,
+   "sha256": "3587f2e3c577c14df070b3084f8cdb7a1725df626f10ade5f0db19d488106516"
+  },
+  {
+   "file": "results/step6/a807_hot_days_sep_feb.csv",
+   "bytes": 802,
+   "sha256": "fa19ebf1e2c815d643f190513f1b629dd0e90e476654ca5936d89bcb1869a3b1"
+  },
+  {
+   "file": "results/step6/a807_months_changed_by_the_rule.csv",
+   "bytes": 142,
+   "sha256": "192245f918c2a41bf12335b6c7eea8846ffd60328fc02dc2add2dfb6a84e73fb"
+  },
+  {
+   "file": "results/step6/era5land_minus_a807_two_rules.csv",
+   "bytes": 487,
+   "sha256": "9baf59680e501f31535884d5c046d2c6797a052812978f9209c6f8094aec0903"
+  },
+  {
+   "file": "results/step6/hours_per_variable.csv",
+   "bytes": 477,
+   "sha256": "06c2348bb24e56423d090697008f5828fe8ab57fa57fe37adad1814ba2cd00c9"
+  },
+  {
+   "file": "results/step6/table_s2.csv",
+   "bytes": 387,
+   "sha256": "529007069848e4bd44fcb5b07a6773ed9cc90af17f5aa04f5ec81f11cfd09bb7"
+  },
+  {
+   "file": "results/step6/table_s2_rule_on_air_temperature.csv",
+   "bytes": 387,
+   "sha256": "2eace36547d6d61c4c57e6d0d6a1ad485ce29cb9871cdc5782f7964865728b44"
+  },
+  {
+   "file": "results/step6/table_s2_sensitivity_separate_annual_means.csv",
+   "bytes": 198,
+   "sha256": "4dee77dffa17f170942787b72de5d5fde33e5ed783bd7e602ef1bf867ca826df"
+  },
+  {
+   "file": "results/step7/nearfield_matched_dates.csv",
+   "bytes": 1438,
+   "sha256": "505ed518c8a7b30d948eda61b7e02819a9c326c6a92b05d8f696d12d0845ee29"
+  },
+  {
+   "file": "results/step7/nearfield_monthly_medians.csv",
+   "bytes": 28761,
+   "sha256": "4c50b75c53dbe9bc0136a53d1f290b0d0d5a4f48fbcf068274b45b38a5f7b1b2"
+  },
+  {
+   "file": "results/step7/table_s5_with_crossing_intervals.csv",
+   "bytes": 2028,
+   "sha256": "3c36243b3a71c3fd6e70953fbda51cbf8da4b1c68b4e220c600aeed6f6f96a16"
+  },
+  {
+   "file": "results/step8/figure_data_consistency.csv",
+   "bytes": 517,
+   "sha256": "3c2d0a694d224e6980de5591eb685a84d4d3cd51298c009fcf0da4f360c6c301"
+  },
+  {
+   "file": "results/step8/sisam_month_coverage.csv",
+   "bytes": 211,
+   "sha256": "684553ec5a7d9dfaf607de9363d3d25afdfb9100a855f1a20c9a44a7375965fb"
+  },
+  {
+   "file": "results/step8/sisam_peak_months.csv",
+   "bytes": 785,
+   "sha256": "34e49dd6f69a386a5da1ac6d5c4dd92763c1fd1c665d70c0e5e61f11a6bed669"
+  },
+  {
+   "file": "results/step8/sisam_summary.csv",
+   "bytes": 240,
+   "sha256": "9a0690107880bb82d0643ffdbb2220ad1b52a5d78a45f0bc5f19195209b45437"
+  },
+  {
+   "file": "results/step9/figure_s1_image_identifiers.csv",
+   "bytes": 554,
+   "sha256": "f7c25d2078929cabfbf6fa98ba0ccdc7fc63d45ccc068f5c3d725e796c283b0a"
+  },
+  {
+   "file": "results/step9/native_grid_vs_ring_tables.csv",
+   "bytes": 1322,
+   "sha256": "0a114a536e5901848b79eb54058cd48fa5c8db8dd3e2dabb33481982699cda00"
+  },
+  {
+   "file": "results/step9/summary.json",
+   "bytes": 2146,
+   "sha256": "46a182ed34f9c5ed98520987388e59f0b30bbc483ef11bd18355167a0502f4b1"
+  },
+  {
+   "file": "results/step9/transitions_5km_native_grid_vs_tables.csv",
+   "bytes": 174,
+   "sha256": "a3252dc08f7dce50e3cc0cac77274011f5702a9e74bed5377654e3ba764ac330"
+  },
+  {
+   "file": "results/step9/tropomi_calendar_month_medians.csv",
+   "bytes": 342,
+   "sha256": "198d0d57d5a4ddc0af20ea599d8447b4bd73202540d62cf732bb6c3fa63a9a54"
+  },
+  {
+   "file": "results/step9/tropomi_figure_data_check.csv",
+   "bytes": 247,
+   "sha256": "cc250203496cd4e9880de107db4a8df1fd4e042a87c505956145c2a938ff5bda"
+  },
+  {
+   "file": "results/step9/tropomi_valid_retrievals_summary.csv",
+   "bytes": 264,
+   "sha256": "0a32000cee34eca56bafca9721893b44a587f13d6896c45a1cb062c61505fdb4"
+  },
+  {
+   "file": "results/step9/tropomi_yearly_maxima.csv",
+   "bytes": 904,
+   "sha256": "ccf55f0163de2fb7b891474ade4e78d5bcddc436627c6bb0aa7baf4f4b7c28f5"
+  },
+  {
+   "file": "run_all.py",
+   "bytes": 27770,
+   "sha256": "ae061f4d2eddc2997280245fdfb441fb19317f0008df9cbeef1f4731391bd695"
+  },
+  {
+   "file": "steps/step1_pollen_counts.py",
+   "bytes": 11721,
+   "sha256": "8b2b4e84551886a5752f446e26262a6e944538f97dab318d3aee89c5038e9e04"
+  },
+  {
+   "file": "steps/step2_greenness_phenology.py",
+   "bytes": 15450,
+   "sha256": "aa8cfa4dc057b72e7ceabfa2100fef45c4b15f1bb5bfa5b8c21c04519793f094"
+  },
+  {
+   "file": "steps/step3_land_cover_change.py",
+   "bytes": 5484,
+   "sha256": "97adf8af736111bab1ee2d058b846247168b9536079c690c192127c2ee232170"
+  },
+  {
+   "file": "steps/step4_station_83842.py",
+   "bytes": 16457,
+   "sha256": "cb29966590dacaf28b17c9f446715b5ba8be7cac1b79ff1d3b538f00ed1e7530"
+  },
+  {
+   "file": "steps/step5_hospital_admissions.py",
+   "bytes": 4044,
+   "sha256": "1bd0f18f2e3c4b4186f38e23faad68adb23aea7f8ee638e3801b3eeb780c64e1"
+  },
+  {
+   "file": "steps/step6_table_s2_stations.py",
+   "bytes": 12590,
+   "sha256": "e45402d8e5c0ed0e33accc7980cff6535dd313e0399a0a80ab7210a9dd64617a"
+  },
+  {
+   "file": "steps/step7_nearfield_phase.py",
+   "bytes": 9388,
+   "sha256": "627d8b46c468d12987a15c7b7e501369e18d6b7a0aa8409c5544f7bf9c05ecd7"
+  },
+  {
+   "file": "steps/step8_air_quality_and_figure_data.py",
+   "bytes": 7849,
+   "sha256": "0e515f99a5a438c58d52e3dd4c03a98de4dc3559cddb307f7f99c60bc54d6e2f"
+  },
+  {
+   "file": "steps/step9_native_grid_and_tropomi_support.py",
+   "bytes": 15428,
+   "sha256": "c722584b7cc7011d33475c871eb60bd33ae6de33b80ec8ce1fee0eff8cd6a560"
+  },
+  {
+   "file": "tests/test_fresh_run_gate.py",
+   "bytes": 3988,
+   "sha256": "74e15d260e28fa837276112d88cad3b658067883b6c59b99876a7756b5aa40e0"
+  }
+ ]
+}

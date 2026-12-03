@@ -1,0 +1,3 @@
+site,grass_frac_5km_1985,urban_frac_5km_1985,grass_frac_5km_2018,urban_frac_5km_2018,grass_frac_5km_2024,urban_frac_5km_2024,evi_ring_used,evi_grass_median_max,evi_grass_median_min,evi_grass_doy_of_median_peak,evi_grass_doy_of_median_min,evi_grass_n_pix_median,mcd12q2_ring,mcd12q2_peak_doy_median_2001_2024,mcd12q2_greenup_doy_median_2001_2024,mcd12q2_numcycles_mode,era5land_T2m_mean_1991_2020,era5land_rain_annual_1991_2020_mm
+HC,0.04,0.932,0.013,0.961,0.007,0.969,buf_10km,0.462,0.296,1,209,160.0,buf_10km,30.0,260.0,1.0,17.2,1576.0
+UFPR,0.046,0.946,0.005,0.992,0.002,0.996,buf_10km,0.469,0.285,1,225,399.0,buf_10km,31.0,258.5,1.0,17.21,1628.0

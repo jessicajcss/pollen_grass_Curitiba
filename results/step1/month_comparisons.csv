@@ -1,0 +1,3 @@
+month_a,month_b,grains_a_every_day_valid,grains_b_every_day_valid,p_every_day_valid,smallest_p_with_20_or_more_valid_days
+September 2023,March,52,42,0.26,0.24
+September 2023,August,52,41,0.21,0.2

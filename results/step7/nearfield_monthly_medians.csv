@@ -1,0 +1,434 @@
+pollen_year,series,compared_with,class,month,dates,monthly_median_evi
+2017/18,all usable dates,,far_5_10km_grass,2017-07,2,0.3453
+2017/18,all usable dates,,far_5_10km_grass,2017-09,3,0.3744
+2017/18,all usable dates,,far_5_10km_grass,2017-11,2,0.5446
+2017/18,all usable dates,,far_5_10km_grass,2017-12,1,
+2017/18,all usable dates,,far_5_10km_grass,2018-01,1,
+2017/18,all usable dates,,far_5_10km_grass,2018-03,2,0.506
+2017/18,all usable dates,,far_5_10km_grass,2018-04,4,0.4598
+2017/18,all usable dates,,far_5_10km_grass,2018-05,4,0.4189
+2017/18,all usable dates,,far_5_10km_grass,2018-06,2,0.3614
+2017/18,all usable dates,,near_1km_lowveg,2017-07,3,0.2993
+2017/18,all usable dates,,near_1km_lowveg,2017-08,1,
+2017/18,all usable dates,,near_1km_lowveg,2017-09,3,0.2881
+2017/18,all usable dates,,near_1km_lowveg,2017-11,2,0.4392
+2017/18,all usable dates,,near_1km_lowveg,2017-12,1,
+2017/18,all usable dates,,near_1km_lowveg,2018-01,1,
+2017/18,all usable dates,,near_1km_lowveg,2018-03,2,0.3884
+2017/18,all usable dates,,near_1km_lowveg,2018-04,4,0.369
+2017/18,all usable dates,,near_1km_lowveg,2018-05,3,0.334
+2017/18,all usable dates,,near_1km_lowveg,2018-06,2,0.2943
+2017/18,all usable dates,,near_2km_lowveg,2017-07,2,0.3004
+2017/18,all usable dates,,near_2km_lowveg,2017-08,1,
+2017/18,all usable dates,,near_2km_lowveg,2017-09,3,0.2896
+2017/18,all usable dates,,near_2km_lowveg,2017-11,2,0.4283
+2017/18,all usable dates,,near_2km_lowveg,2017-12,1,
+2017/18,all usable dates,,near_2km_lowveg,2018-01,1,
+2017/18,all usable dates,,near_2km_lowveg,2018-03,2,0.3813
+2017/18,all usable dates,,near_2km_lowveg,2018-04,4,0.3607
+2017/18,all usable dates,,near_2km_lowveg,2018-05,3,0.3312
+2017/18,all usable dates,,near_2km_lowveg,2018-06,2,0.2922
+2017/18,all usable dates,,near_2km_turflike,2017-07,2,0.2863
+2017/18,all usable dates,,near_2km_turflike,2017-08,1,
+2017/18,all usable dates,,near_2km_turflike,2017-09,3,0.2799
+2017/18,all usable dates,,near_2km_turflike,2017-11,2,0.3796
+2017/18,all usable dates,,near_2km_turflike,2017-12,1,
+2017/18,all usable dates,,near_2km_turflike,2018-01,1,
+2017/18,all usable dates,,near_2km_turflike,2018-03,2,0.3497
+2017/18,all usable dates,,near_2km_turflike,2018-04,4,0.3291
+2017/18,all usable dates,,near_2km_turflike,2018-05,3,0.3148
+2017/18,all usable dates,,near_2km_turflike,2018-06,2,0.2799
+2017/18,all usable dates,,near_2km_seasonal,2017-07,2,0.3053
+2017/18,all usable dates,,near_2km_seasonal,2017-08,1,
+2017/18,all usable dates,,near_2km_seasonal,2017-09,3,0.2936
+2017/18,all usable dates,,near_2km_seasonal,2017-11,2,0.4444
+2017/18,all usable dates,,near_2km_seasonal,2017-12,1,
+2017/18,all usable dates,,near_2km_seasonal,2018-01,1,
+2017/18,all usable dates,,near_2km_seasonal,2018-03,2,0.3924
+2017/18,all usable dates,,near_2km_seasonal,2018-04,4,0.3721
+2017/18,all usable dates,,near_2km_seasonal,2018-05,3,0.337
+2017/18,all usable dates,,near_2km_seasonal,2018-06,2,0.2966
+2017/18,matched dates,far_5_10km_grass,near_1km_lowveg,2017-07,2,0.3102
+2017/18,matched dates,far_5_10km_grass,near_1km_lowveg,2017-09,3,0.2881
+2017/18,matched dates,far_5_10km_grass,near_1km_lowveg,2017-11,2,0.4392
+2017/18,matched dates,far_5_10km_grass,near_1km_lowveg,2017-12,1,
+2017/18,matched dates,far_5_10km_grass,near_1km_lowveg,2018-01,1,
+2017/18,matched dates,far_5_10km_grass,near_1km_lowveg,2018-03,2,0.3884
+2017/18,matched dates,far_5_10km_grass,near_1km_lowveg,2018-04,4,0.369
+2017/18,matched dates,far_5_10km_grass,near_1km_lowveg,2018-05,3,0.334
+2017/18,matched dates,far_5_10km_grass,near_1km_lowveg,2018-06,2,0.2943
+2017/18,matched dates,near_1km_lowveg,far_5_10km_grass,2017-07,2,0.3453
+2017/18,matched dates,near_1km_lowveg,far_5_10km_grass,2017-09,3,0.3744
+2017/18,matched dates,near_1km_lowveg,far_5_10km_grass,2017-11,2,0.5446
+2017/18,matched dates,near_1km_lowveg,far_5_10km_grass,2017-12,1,
+2017/18,matched dates,near_1km_lowveg,far_5_10km_grass,2018-01,1,
+2017/18,matched dates,near_1km_lowveg,far_5_10km_grass,2018-03,2,0.506
+2017/18,matched dates,near_1km_lowveg,far_5_10km_grass,2018-04,4,0.4598
+2017/18,matched dates,near_1km_lowveg,far_5_10km_grass,2018-05,3,0.4066
+2017/18,matched dates,near_1km_lowveg,far_5_10km_grass,2018-06,2,0.3614
+2017/18,matched dates,far_5_10km_grass,near_2km_lowveg,2017-07,2,0.3004
+2017/18,matched dates,far_5_10km_grass,near_2km_lowveg,2017-09,3,0.2896
+2017/18,matched dates,far_5_10km_grass,near_2km_lowveg,2017-11,2,0.4283
+2017/18,matched dates,far_5_10km_grass,near_2km_lowveg,2017-12,1,
+2017/18,matched dates,far_5_10km_grass,near_2km_lowveg,2018-01,1,
+2017/18,matched dates,far_5_10km_grass,near_2km_lowveg,2018-03,2,0.3813
+2017/18,matched dates,far_5_10km_grass,near_2km_lowveg,2018-04,4,0.3607
+2017/18,matched dates,far_5_10km_grass,near_2km_lowveg,2018-05,3,0.3312
+2017/18,matched dates,far_5_10km_grass,near_2km_lowveg,2018-06,2,0.2922
+2017/18,matched dates,near_2km_lowveg,far_5_10km_grass,2017-07,2,0.3453
+2017/18,matched dates,near_2km_lowveg,far_5_10km_grass,2017-09,3,0.3744
+2017/18,matched dates,near_2km_lowveg,far_5_10km_grass,2017-11,2,0.5446
+2017/18,matched dates,near_2km_lowveg,far_5_10km_grass,2017-12,1,
+2017/18,matched dates,near_2km_lowveg,far_5_10km_grass,2018-01,1,
+2017/18,matched dates,near_2km_lowveg,far_5_10km_grass,2018-03,2,0.506
+2017/18,matched dates,near_2km_lowveg,far_5_10km_grass,2018-04,4,0.4598
+2017/18,matched dates,near_2km_lowveg,far_5_10km_grass,2018-05,3,0.4066
+2017/18,matched dates,near_2km_lowveg,far_5_10km_grass,2018-06,2,0.3614
+2017/18,matched dates,far_5_10km_grass,near_2km_turflike,2017-07,2,0.2863
+2017/18,matched dates,far_5_10km_grass,near_2km_turflike,2017-09,3,0.2799
+2017/18,matched dates,far_5_10km_grass,near_2km_turflike,2017-11,2,0.3796
+2017/18,matched dates,far_5_10km_grass,near_2km_turflike,2017-12,1,
+2017/18,matched dates,far_5_10km_grass,near_2km_turflike,2018-01,1,
+2017/18,matched dates,far_5_10km_grass,near_2km_turflike,2018-03,2,0.3497
+2017/18,matched dates,far_5_10km_grass,near_2km_turflike,2018-04,4,0.3291
+2017/18,matched dates,far_5_10km_grass,near_2km_turflike,2018-05,3,0.3148
+2017/18,matched dates,far_5_10km_grass,near_2km_turflike,2018-06,2,0.2799
+2017/18,matched dates,near_2km_turflike,far_5_10km_grass,2017-07,2,0.3453
+2017/18,matched dates,near_2km_turflike,far_5_10km_grass,2017-09,3,0.3744
+2017/18,matched dates,near_2km_turflike,far_5_10km_grass,2017-11,2,0.5446
+2017/18,matched dates,near_2km_turflike,far_5_10km_grass,2017-12,1,
+2017/18,matched dates,near_2km_turflike,far_5_10km_grass,2018-01,1,
+2017/18,matched dates,near_2km_turflike,far_5_10km_grass,2018-03,2,0.506
+2017/18,matched dates,near_2km_turflike,far_5_10km_grass,2018-04,4,0.4598
+2017/18,matched dates,near_2km_turflike,far_5_10km_grass,2018-05,3,0.4066
+2017/18,matched dates,near_2km_turflike,far_5_10km_grass,2018-06,2,0.3614
+2017/18,matched dates,far_5_10km_grass,near_2km_seasonal,2017-07,2,0.3053
+2017/18,matched dates,far_5_10km_grass,near_2km_seasonal,2017-09,3,0.2936
+2017/18,matched dates,far_5_10km_grass,near_2km_seasonal,2017-11,2,0.4444
+2017/18,matched dates,far_5_10km_grass,near_2km_seasonal,2017-12,1,
+2017/18,matched dates,far_5_10km_grass,near_2km_seasonal,2018-01,1,
+2017/18,matched dates,far_5_10km_grass,near_2km_seasonal,2018-03,2,0.3924
+2017/18,matched dates,far_5_10km_grass,near_2km_seasonal,2018-04,4,0.3721
+2017/18,matched dates,far_5_10km_grass,near_2km_seasonal,2018-05,3,0.337
+2017/18,matched dates,far_5_10km_grass,near_2km_seasonal,2018-06,2,0.2966
+2017/18,matched dates,near_2km_seasonal,far_5_10km_grass,2017-07,2,0.3453
+2017/18,matched dates,near_2km_seasonal,far_5_10km_grass,2017-09,3,0.3744
+2017/18,matched dates,near_2km_seasonal,far_5_10km_grass,2017-11,2,0.5446
+2017/18,matched dates,near_2km_seasonal,far_5_10km_grass,2017-12,1,
+2017/18,matched dates,near_2km_seasonal,far_5_10km_grass,2018-01,1,
+2017/18,matched dates,near_2km_seasonal,far_5_10km_grass,2018-03,2,0.506
+2017/18,matched dates,near_2km_seasonal,far_5_10km_grass,2018-04,4,0.4598
+2017/18,matched dates,near_2km_seasonal,far_5_10km_grass,2018-05,3,0.4066
+2017/18,matched dates,near_2km_seasonal,far_5_10km_grass,2018-06,2,0.3614
+2018/19,all usable dates,,far_5_10km_grass,2018-07,3,0.323
+2018/19,all usable dates,,far_5_10km_grass,2018-08,1,
+2018/19,all usable dates,,far_5_10km_grass,2018-09,2,0.3845
+2018/19,all usable dates,,far_5_10km_grass,2018-10,2,0.5029
+2018/19,all usable dates,,far_5_10km_grass,2018-11,1,
+2018/19,all usable dates,,far_5_10km_grass,2018-12,4,0.5568
+2018/19,all usable dates,,far_5_10km_grass,2019-01,3,0.5607
+2018/19,all usable dates,,far_5_10km_grass,2019-02,3,0.552
+2018/19,all usable dates,,far_5_10km_grass,2019-03,2,0.5127
+2018/19,all usable dates,,far_5_10km_grass,2019-04,2,0.4764
+2018/19,all usable dates,,far_5_10km_grass,2019-05,2,0.4715
+2018/19,all usable dates,,far_5_10km_grass,2019-06,6,0.4193
+2018/19,all usable dates,,near_1km_lowveg,2018-07,3,0.2676
+2018/19,all usable dates,,near_1km_lowveg,2018-08,1,
+2018/19,all usable dates,,near_1km_lowveg,2018-09,2,0.32
+2018/19,all usable dates,,near_1km_lowveg,2018-10,1,
+2018/19,all usable dates,,near_1km_lowveg,2018-11,2,0.424
+2018/19,all usable dates,,near_1km_lowveg,2018-12,5,0.4142
+2018/19,all usable dates,,near_1km_lowveg,2019-01,3,0.4301
+2018/19,all usable dates,,near_1km_lowveg,2019-02,3,0.4271
+2018/19,all usable dates,,near_1km_lowveg,2019-03,2,0.3812
+2018/19,all usable dates,,near_1km_lowveg,2019-04,2,0.3542
+2018/19,all usable dates,,near_1km_lowveg,2019-05,2,0.3769
+2018/19,all usable dates,,near_1km_lowveg,2019-06,6,0.3269
+2018/19,all usable dates,,near_2km_lowveg,2018-07,3,0.2608
+2018/19,all usable dates,,near_2km_lowveg,2018-08,1,
+2018/19,all usable dates,,near_2km_lowveg,2018-09,2,0.3117
+2018/19,all usable dates,,near_2km_lowveg,2018-10,1,
+2018/19,all usable dates,,near_2km_lowveg,2018-11,2,0.4036
+2018/19,all usable dates,,near_2km_lowveg,2018-12,5,0.4014
+2018/19,all usable dates,,near_2km_lowveg,2019-01,3,0.4088
+2018/19,all usable dates,,near_2km_lowveg,2019-02,3,0.4108
+2018/19,all usable dates,,near_2km_lowveg,2019-03,2,0.3775
+2018/19,all usable dates,,near_2km_lowveg,2019-04,1,
+2018/19,all usable dates,,near_2km_lowveg,2019-05,2,0.368
+2018/19,all usable dates,,near_2km_lowveg,2019-06,6,0.3279
+2018/19,all usable dates,,near_2km_turflike,2018-07,3,0.27
+2018/19,all usable dates,,near_2km_turflike,2018-08,1,
+2018/19,all usable dates,,near_2km_turflike,2018-09,2,0.3004
+2018/19,all usable dates,,near_2km_turflike,2018-10,1,
+2018/19,all usable dates,,near_2km_turflike,2018-11,2,0.353
+2018/19,all usable dates,,near_2km_turflike,2018-12,5,0.3564
+2018/19,all usable dates,,near_2km_turflike,2019-01,3,0.3565
+2018/19,all usable dates,,near_2km_turflike,2019-02,3,0.3551
+2018/19,all usable dates,,near_2km_turflike,2019-03,2,0.3396
+2018/19,all usable dates,,near_2km_turflike,2019-04,1,
+2018/19,all usable dates,,near_2km_turflike,2019-05,2,0.3431
+2018/19,all usable dates,,near_2km_turflike,2019-06,6,0.3176
+2018/19,all usable dates,,near_2km_seasonal,2018-07,3,0.2574
+2018/19,all usable dates,,near_2km_seasonal,2018-08,1,
+2018/19,all usable dates,,near_2km_seasonal,2018-09,2,0.3159
+2018/19,all usable dates,,near_2km_seasonal,2018-10,1,
+2018/19,all usable dates,,near_2km_seasonal,2018-11,2,0.4216
+2018/19,all usable dates,,near_2km_seasonal,2018-12,5,0.4182
+2018/19,all usable dates,,near_2km_seasonal,2019-01,3,0.4281
+2018/19,all usable dates,,near_2km_seasonal,2019-02,3,0.4294
+2018/19,all usable dates,,near_2km_seasonal,2019-03,2,0.3915
+2018/19,all usable dates,,near_2km_seasonal,2019-04,1,
+2018/19,all usable dates,,near_2km_seasonal,2019-05,2,0.3772
+2018/19,all usable dates,,near_2km_seasonal,2019-06,6,0.3317
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2018-07,3,0.2676
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2018-08,1,
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2018-09,2,0.32
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2018-10,1,
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2018-11,1,
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2018-12,4,0.3957
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2019-01,3,0.4301
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2019-02,3,0.4271
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2019-03,2,0.3812
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2019-04,1,
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2019-05,2,0.3769
+2018/19,matched dates,far_5_10km_grass,near_1km_lowveg,2019-06,6,0.3269
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2018-07,3,0.323
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2018-08,1,
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2018-09,2,0.3845
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2018-10,1,
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2018-11,1,
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2018-12,4,0.5568
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2019-01,3,0.5607
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2019-02,3,0.552
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2019-03,2,0.5127
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2019-04,1,
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2019-05,2,0.4715
+2018/19,matched dates,near_1km_lowveg,far_5_10km_grass,2019-06,6,0.4193
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2018-07,3,0.2608
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2018-08,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2018-09,2,0.3117
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2018-10,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2018-11,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2018-12,4,0.3888
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2019-01,3,0.4088
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2019-02,3,0.4108
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2019-03,2,0.3775
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2019-04,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2019-05,2,0.368
+2018/19,matched dates,far_5_10km_grass,near_2km_lowveg,2019-06,6,0.3279
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2018-07,3,0.323
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2018-08,1,
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2018-09,2,0.3845
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2018-10,1,
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2018-11,1,
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2018-12,4,0.5568
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2019-01,3,0.5607
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2019-02,3,0.552
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2019-03,2,0.5127
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2019-04,1,
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2019-05,2,0.4715
+2018/19,matched dates,near_2km_lowveg,far_5_10km_grass,2019-06,6,0.4193
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2018-07,3,0.27
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2018-08,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2018-09,2,0.3004
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2018-10,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2018-11,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2018-12,4,0.3374
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2019-01,3,0.3565
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2019-02,3,0.3551
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2019-03,2,0.3396
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2019-04,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2019-05,2,0.3431
+2018/19,matched dates,far_5_10km_grass,near_2km_turflike,2019-06,6,0.3176
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2018-07,3,0.323
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2018-08,1,
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2018-09,2,0.3845
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2018-10,1,
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2018-11,1,
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2018-12,4,0.5568
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2019-01,3,0.5607
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2019-02,3,0.552
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2019-03,2,0.5127
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2019-04,1,
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2019-05,2,0.4715
+2018/19,matched dates,near_2km_turflike,far_5_10km_grass,2019-06,6,0.4193
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2018-07,3,0.2574
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2018-08,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2018-09,2,0.3159
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2018-10,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2018-11,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2018-12,4,0.4083
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2019-01,3,0.4281
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2019-02,3,0.4294
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2019-03,2,0.3915
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2019-04,1,
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2019-05,2,0.3772
+2018/19,matched dates,far_5_10km_grass,near_2km_seasonal,2019-06,6,0.3317
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2018-07,3,0.323
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2018-08,1,
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2018-09,2,0.3845
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2018-10,1,
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2018-11,1,
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2018-12,4,0.5568
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2019-01,3,0.5607
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2019-02,3,0.552
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2019-03,2,0.5127
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2019-04,1,
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2019-05,2,0.4715
+2018/19,matched dates,near_2km_seasonal,far_5_10km_grass,2019-06,6,0.4193
+2023/24,all usable dates,,far_5_10km_grass,2023-07,1,
+2023/24,all usable dates,,far_5_10km_grass,2023-08,4,0.3315
+2023/24,all usable dates,,far_5_10km_grass,2023-09,4,0.4126
+2023/24,all usable dates,,far_5_10km_grass,2023-10,2,0.4397
+2023/24,all usable dates,,far_5_10km_grass,2023-11,1,
+2023/24,all usable dates,,far_5_10km_grass,2023-12,1,
+2023/24,all usable dates,,far_5_10km_grass,2024-01,3,0.4756
+2023/24,all usable dates,,far_5_10km_grass,2024-02,3,0.4834
+2023/24,all usable dates,,far_5_10km_grass,2024-03,2,0.4799
+2023/24,all usable dates,,far_5_10km_grass,2024-04,3,0.4375
+2023/24,all usable dates,,far_5_10km_grass,2024-05,3,0.4066
+2023/24,all usable dates,,far_5_10km_grass,2024-06,3,0.3783
+2023/24,all usable dates,,near_1km_lowveg,2023-07,1,
+2023/24,all usable dates,,near_1km_lowveg,2023-08,4,0.3005
+2023/24,all usable dates,,near_1km_lowveg,2023-09,3,0.3663
+2023/24,all usable dates,,near_1km_lowveg,2023-10,2,0.4283
+2023/24,all usable dates,,near_1km_lowveg,2023-11,1,
+2023/24,all usable dates,,near_1km_lowveg,2023-12,1,
+2023/24,all usable dates,,near_1km_lowveg,2024-01,3,0.399
+2023/24,all usable dates,,near_1km_lowveg,2024-02,3,0.4013
+2023/24,all usable dates,,near_1km_lowveg,2024-03,2,0.4194
+2023/24,all usable dates,,near_1km_lowveg,2024-04,2,0.3672
+2023/24,all usable dates,,near_1km_lowveg,2024-05,3,0.3486
+2023/24,all usable dates,,near_1km_lowveg,2024-06,3,0.319
+2023/24,all usable dates,,near_2km_lowveg,2023-07,1,
+2023/24,all usable dates,,near_2km_lowveg,2023-08,4,0.3008
+2023/24,all usable dates,,near_2km_lowveg,2023-09,3,0.3583
+2023/24,all usable dates,,near_2km_lowveg,2023-10,2,0.4157
+2023/24,all usable dates,,near_2km_lowveg,2023-11,1,
+2023/24,all usable dates,,near_2km_lowveg,2023-12,1,
+2023/24,all usable dates,,near_2km_lowveg,2024-01,3,0.3973
+2023/24,all usable dates,,near_2km_lowveg,2024-02,3,0.3886
+2023/24,all usable dates,,near_2km_lowveg,2024-03,3,0.4121
+2023/24,all usable dates,,near_2km_lowveg,2024-04,2,0.3679
+2023/24,all usable dates,,near_2km_lowveg,2024-05,3,0.3338
+2023/24,all usable dates,,near_2km_lowveg,2024-06,3,0.3113
+2023/24,all usable dates,,near_2km_turflike,2023-07,1,
+2023/24,all usable dates,,near_2km_turflike,2023-08,4,0.2922
+2023/24,all usable dates,,near_2km_turflike,2023-09,3,0.3398
+2023/24,all usable dates,,near_2km_turflike,2023-10,2,0.3782
+2023/24,all usable dates,,near_2km_turflike,2023-11,1,
+2023/24,all usable dates,,near_2km_turflike,2023-12,1,
+2023/24,all usable dates,,near_2km_turflike,2024-01,3,0.3628
+2023/24,all usable dates,,near_2km_turflike,2024-02,3,0.3589
+2023/24,all usable dates,,near_2km_turflike,2024-03,3,0.3734
+2023/24,all usable dates,,near_2km_turflike,2024-04,2,0.3488
+2023/24,all usable dates,,near_2km_turflike,2024-05,3,0.3187
+2023/24,all usable dates,,near_2km_turflike,2024-06,3,0.3097
+2023/24,all usable dates,,near_2km_seasonal,2023-07,1,
+2023/24,all usable dates,,near_2km_seasonal,2023-08,4,0.3079
+2023/24,all usable dates,,near_2km_seasonal,2023-09,3,0.3737
+2023/24,all usable dates,,near_2km_seasonal,2023-10,2,0.4471
+2023/24,all usable dates,,near_2km_seasonal,2023-11,1,
+2023/24,all usable dates,,near_2km_seasonal,2023-12,1,
+2023/24,all usable dates,,near_2km_seasonal,2024-01,3,0.4262
+2023/24,all usable dates,,near_2km_seasonal,2024-02,3,0.4134
+2023/24,all usable dates,,near_2km_seasonal,2024-03,3,0.4444
+2023/24,all usable dates,,near_2km_seasonal,2024-04,2,0.3839
+2023/24,all usable dates,,near_2km_seasonal,2024-05,3,0.3352
+2023/24,all usable dates,,near_2km_seasonal,2024-06,3,0.3126
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2023-07,1,
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2023-08,4,0.3005
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2023-09,3,0.3663
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2023-10,2,0.4283
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2023-11,1,
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2023-12,1,
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2024-01,3,0.399
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2024-02,3,0.4013
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2024-03,2,0.4194
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2024-04,2,0.3672
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2024-05,3,0.3486
+2023/24,matched dates,far_5_10km_grass,near_1km_lowveg,2024-06,3,0.319
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2023-07,1,
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2023-08,4,0.3315
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2023-09,3,0.4222
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2023-10,2,0.4397
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2023-11,1,
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2023-12,1,
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2024-01,3,0.4756
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2024-02,3,0.4834
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2024-03,2,0.4799
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2024-04,2,0.4464
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2024-05,3,0.4066
+2023/24,matched dates,near_1km_lowveg,far_5_10km_grass,2024-06,3,0.3783
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2023-07,1,
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2023-08,4,0.3008
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2023-09,3,0.3583
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2023-10,2,0.4157
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2023-11,1,
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2023-12,1,
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2024-01,3,0.3973
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2024-02,3,0.3886
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2024-03,2,0.4175
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2024-04,2,0.3679
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2024-05,3,0.3338
+2023/24,matched dates,far_5_10km_grass,near_2km_lowveg,2024-06,3,0.3113
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2023-07,1,
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2023-08,4,0.3315
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2023-09,3,0.4222
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2023-10,2,0.4397
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2023-11,1,
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2023-12,1,
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2024-01,3,0.4756
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2024-02,3,0.4834
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2024-03,2,0.4799
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2024-04,2,0.4464
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2024-05,3,0.4066
+2023/24,matched dates,near_2km_lowveg,far_5_10km_grass,2024-06,3,0.3783
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2023-07,1,
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2023-08,4,0.2922
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2023-09,3,0.3398
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2023-10,2,0.3782
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2023-11,1,
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2023-12,1,
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2024-01,3,0.3628
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2024-02,3,0.3589
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2024-03,2,0.3801
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2024-04,2,0.3488
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2024-05,3,0.3187
+2023/24,matched dates,far_5_10km_grass,near_2km_turflike,2024-06,3,0.3097
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2023-07,1,
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2023-08,4,0.3315
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2023-09,3,0.4222
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2023-10,2,0.4397
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2023-11,1,
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2023-12,1,
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2024-01,3,0.4756
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2024-02,3,0.4834
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2024-03,2,0.4799
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2024-04,2,0.4464
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2024-05,3,0.4066
+2023/24,matched dates,near_2km_turflike,far_5_10km_grass,2024-06,3,0.3783
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2023-07,1,
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2023-08,4,0.3079
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2023-09,3,0.3737
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2023-10,2,0.4471
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2023-11,1,
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2023-12,1,
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2024-01,3,0.4262
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2024-02,3,0.4134
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2024-03,2,0.4488
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2024-04,2,0.3839
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2024-05,3,0.3352
+2023/24,matched dates,far_5_10km_grass,near_2km_seasonal,2024-06,3,0.3126
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2023-07,1,
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2023-08,4,0.3315
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2023-09,3,0.4222
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2023-10,2,0.4397
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2023-11,1,
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2023-12,1,
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2024-01,3,0.4756
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2024-02,3,0.4834
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2024-03,2,0.4799
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2024-04,2,0.4464
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2024-05,3,0.4066
+2023/24,matched dates,near_2km_seasonal,far_5_10km_grass,2024-06,3,0.3783

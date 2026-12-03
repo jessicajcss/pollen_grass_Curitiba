@@ -1,0 +1,5 @@
+pollutant,years,years_peak_in_September,years_peak_in_August_or_September,years_peak_in_May_to_August,mean_August_September,mean_February_April
+PM2.5,16,7,12,8,14.8,9.0
+O3,16,13,14,1,53.2,35.9
+NO2,16,0,5,16,4.7,4.0
+PM10,16,7,12,8,21.0,12.9

@@ -1,0 +1,37 @@
+site,ring,ring_area_ha,classes,share_1985_pct,share_2000_pct,share_2024_pct,decline_pct,share_of_loss_before_2000_pct
+Centro Politecnico (Hirst site),buf_1km,314,grassland + pasture + mosaic of uses,2.11,1.21,0.0,100.0,42.6
+Centro Politecnico (Hirst site),buf_1km,314,grassland + pasture (without mosaic of uses),0.59,0.31,0.0,100.0,47.8
+Centro Politecnico (Hirst site),buf_1km,314,urban area,94.41,94.98,100.0,,
+Centro Politecnico (Hirst site),buf_2km,1255,grassland + pasture + mosaic of uses,1.16,0.47,0.0,100.0,59.4
+Centro Politecnico (Hirst site),buf_2km,1255,grassland + pasture (without mosaic of uses),0.35,0.24,0.0,100.0,30.9
+Centro Politecnico (Hirst site),buf_2km,1255,urban area,97.78,98.38,100.0,,
+Centro Politecnico (Hirst site),buf_5km,7847,grassland + pasture + mosaic of uses,4.64,0.6,0.25,94.7,92.0
+Centro Politecnico (Hirst site),buf_5km,7847,grassland + pasture (without mosaic of uses),3.72,0.4,0.02,99.4,89.8
+Centro Politecnico (Hirst site),buf_5km,7847,urban area,94.6,98.91,99.63,,
+Centro Politecnico (Hirst site),buf_10km,31390,grassland + pasture + mosaic of uses,17.44,8.56,6.8,61.0,83.4
+Centro Politecnico (Hirst site),buf_10km,31390,grassland + pasture (without mosaic of uses),11.7,6.14,3.61,69.2,68.6
+Centro Politecnico (Hirst site),buf_10km,31390,urban area,75.81,83.77,87.78,,
+Centro Politecnico (Hirst site),buf_25km,196197,grassland + pasture + mosaic of uses,32.74,20.98,19.17,41.4,86.7
+Centro Politecnico (Hirst site),buf_25km,196197,grassland + pasture (without mosaic of uses),22.98,17.63,11.38,50.5,46.1
+Centro Politecnico (Hirst site),buf_25km,196197,urban area,24.33,29.36,33.86,,
+Centro Politecnico (Hirst site),ann_10_25km,164806,grassland + pasture + mosaic of uses,35.66,23.35,21.53,39.6,87.2
+Centro Politecnico (Hirst site),ann_10_25km,164806,grassland + pasture (without mosaic of uses),25.13,19.82,12.86,48.8,43.3
+Centro Politecnico (Hirst site),ann_10_25km,164806,urban area,14.53,19.0,23.58,,
+Hospital de Clinicas (Durham site),buf_1km,314,grassland + pasture + mosaic of uses,0.0,0.0,0.0,,
+Hospital de Clinicas (Durham site),buf_1km,314,grassland + pasture (without mosaic of uses),0.0,0.0,0.0,,
+Hospital de Clinicas (Durham site),buf_1km,314,urban area,100.0,100.0,100.0,,
+Hospital de Clinicas (Durham site),buf_2km,1255,grassland + pasture + mosaic of uses,0.0,0.0,0.0,,
+Hospital de Clinicas (Durham site),buf_2km,1255,grassland + pasture (without mosaic of uses),0.0,0.0,0.0,,
+Hospital de Clinicas (Durham site),buf_2km,1255,urban area,100.0,100.0,100.0,,
+Hospital de Clinicas (Durham site),buf_5km,7847,grassland + pasture + mosaic of uses,3.96,1.58,0.7,82.2,73.0
+Hospital de Clinicas (Durham site),buf_5km,7847,grassland + pasture (without mosaic of uses),2.2,0.67,0.2,90.9,76.6
+Hospital de Clinicas (Durham site),buf_5km,7847,urban area,93.24,95.18,96.88,,
+Hospital de Clinicas (Durham site),buf_10km,31390,grassland + pasture + mosaic of uses,13.15,5.26,3.38,74.3,80.7
+Hospital de Clinicas (Durham site),buf_10km,31390,grassland + pasture (without mosaic of uses),9.67,3.91,1.51,84.4,70.6
+Hospital de Clinicas (Durham site),buf_10km,31390,urban area,75.26,83.03,87.15,,
+Hospital de Clinicas (Durham site),buf_25km,196196,grassland + pasture + mosaic of uses,31.32,20.13,18.35,41.4,86.2
+Hospital de Clinicas (Durham site),buf_25km,196196,grassland + pasture (without mosaic of uses),22.08,16.88,10.75,51.3,45.9
+Hospital de Clinicas (Durham site),buf_25km,196196,urban area,24.16,29.04,33.43,,
+Hospital de Clinicas (Durham site),ann_10_25km,164805,grassland + pasture + mosaic of uses,34.78,22.97,21.2,39.0,87.0
+Hospital de Clinicas (Durham site),ann_10_25km,164805,grassland + pasture (without mosaic of uses),24.45,19.34,12.51,48.8,42.7
+Hospital de Clinicas (Durham site),ann_10_25km,164805,urban area,14.43,18.75,23.2,,

@@ -1,0 +1,21 @@
+run_utc,check,recomputed,printed in the paper,agrees,detail
+2026-12-02T23:16:15Z,"Centro Politécnico (Hirst), buf_10km, grass_share_pct, 1985",17.4,17.4,True,unrounded 17.4445
+2026-12-02T23:16:15Z,"Centro Politécnico (Hirst), buf_10km, grass_share_pct, 2024",6.8,6.8,True,unrounded 6.7956
+2026-12-02T23:16:15Z,"Hospital de Clínicas (Durham), buf_10km, grass_share_pct, 1985",13.2,13.2,True,unrounded 13.1517
+2026-12-02T23:16:15Z,"Hospital de Clínicas (Durham), buf_10km, grass_share_pct, 2024",3.4,3.4,True,unrounded 3.3842
+2026-12-02T23:16:15Z,"Centro Politécnico (Hirst), buf_5km, grass_share_pct, 1985",4.6,4.6,True,unrounded 4.6405
+2026-12-02T23:16:15Z,"Centro Politécnico (Hirst), buf_5km, grass_share_pct, 2024",0.25,0.25,True,unrounded 0.2475
+2026-12-02T23:16:15Z,"Hospital de Clínicas (Durham), buf_5km, grass_share_pct, 1985",4.0,4.0,True,unrounded 3.9570
+2026-12-02T23:16:15Z,"Hospital de Clínicas (Durham), buf_5km, grass_share_pct, 2024",0.7,0.7,True,unrounded 0.7031
+2026-12-02T23:16:15Z,"Centro Politécnico (Hirst), buf_5km, urban_share_pct, 1985",94.6,94.6,True,unrounded 94.6019
+2026-12-02T23:16:15Z,"Centro Politécnico (Hirst), buf_5km, urban_share_pct, 2024",99.6,99.6,True,unrounded 99.6328
+2026-12-02T23:16:15Z,"Hospital de Clínicas (Durham), buf_5km, urban_share_pct, 1985",93.2,93.2,True,unrounded 93.2364
+2026-12-02T23:16:15Z,"Hospital de Clínicas (Durham), buf_5km, urban_share_pct, 2024",96.9,96.9,True,unrounded 96.8768
+2026-12-02T23:16:15Z,"Centro Politécnico (Hirst), decline of the grass-dominated classes within 10 km, 1985–2024 (%)",61; 69 without mosaic of uses,61; 69,True,unrounded 61.04; 69.15
+2026-12-02T23:16:15Z,"Hospital de Clínicas (Durham), decline of the grass-dominated classes within 10 km, 1985–2024 (%)",74; 84 without mosaic of uses,74; 84,True,unrounded 74.27; 84.40
+2026-12-02T23:16:15Z,"Centro Politécnico (Hirst), last year with a grass-dominated pixel within 2 km",2011,2011,True,"paper: 2011 at the Centro Politécnico, none at the Hospital de Clínicas"
+2026-12-02T23:16:15Z,"Hospital de Clínicas (Durham), last year with a grass-dominated pixel within 2 km",none,none,True,"paper: 2011 at the Centro Politécnico, none at the Hospital de Clínicas"
+2026-12-02T23:16:15Z,"Centro Politécnico (Hirst), within 5 km, 1985–2024: ha that changed class; pasture to urban",415; 276,415; 276,True,unrounded 414.9; 276.0; total of the ring 7846.9 ha
+2026-12-02T23:16:15Z,"Hospital de Clínicas (Durham), within 5 km, 1985–2024: ha that changed class; pasture to urban",393; 110,393; 110,True,unrounded 393.3; 110.4; total of the ring 7846.9 ha
+2026-12-02T23:16:15Z,TROPOMI: months of July 2018–December 2024 with fewer than 10 valid observations per pixel (Centro Politécnico; Hospital de Clínicas),36; 37 of 78,not reported,True,median valid observations per month 10 and 10; mean column ratio Centro Politécnico / Hospital de Clínicas 1.073
+2026-12-02T23:16:15Z,Figure S1b–d: images found on the three dates of Text S4,3,one Landsat 2 MSS scene and the Sentinel-2 tiles of two dates,True,identifiers in figure_s1_image_identifiers.csv

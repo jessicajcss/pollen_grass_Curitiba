@@ -1,0 +1,318 @@
+{
+ "station": {
+  "Nome": "CURITIBA",
+  "Codigo Estacao": "83842",
+  "Latitude": "-25.4486111",
+  "Longitude": "-49.23055554",
+  "Altitude": "923.5",
+  "Situacao": "Fechada",
+  "Data Inicial": "1980-01-01",
+  "Data Final": "2021-07-24",
+  "Periodicidade da Medicao": "Diaria"
+ },
+ "rows": 15181,
+ "first": "1980-01-01",
+ "last": "2021-07-24",
+ "missing_share": {
+  "tmean": 0.017,
+  "tmax": 0.018,
+  "tmin": 0.014,
+  "prec_mm": 0.022,
+  "rh": 0.078
+ },
+ "years_with_lt_330_valid_tmean": {
+  "2018": 281,
+  "2020": 296,
+  "2021": 176
+ },
+ "normals_check": {
+  "years_complete_1991_2020": 26,
+  "tmean_mean": 17.75,
+  "rh_mean": 80.6,
+  "prec_mean": 1617.4,
+  "published_normals_1991_2020": {
+   "tmean": 17.8,
+   "rh": 80.5,
+   "prec": 1630.7,
+   "tmax": 23.8,
+   "tmin": 13.8
+  }
+ },
+ "campaign_years": {
+  "1981/82": {
+   "tmean_anom_vs_1991_2020": {
+    "JJA": null,
+    "SON": -0.86,
+    "DJF": -1.62,
+    "MAM": -1.79
+   },
+   "tmax_anom": {
+    "JJA": null,
+    "SON": -0.49,
+    "DJF": -1.79,
+    "MAM": -2.11
+   },
+   "tmin_anom": {
+    "JJA": null,
+    "SON": -1.1,
+    "DJF": -1.63,
+    "MAM": -1.52
+   },
+   "tmean_anom_available_months": {
+    "JJA": [
+     -2.0,
+     "Jun-Jul"
+    ],
+    "SON": [
+     -0.86,
+     "Sep-Oct-Nov"
+    ],
+    "DJF": [
+     -1.62,
+     "Dec-Jan-Feb"
+    ],
+    "MAM": [
+     -1.79,
+     "Mar-Apr-May"
+    ]
+   },
+   "n_months_per_season": {
+    "JJA": 2,
+    "SON": 3,
+    "DJF": 3,
+    "MAM": 3
+   },
+   "thermal_time_to_1Sep": 473.1,
+   "thermal_time_to_1Oct": 799.9,
+   "thermal_time_to_1Nov": 1109.3,
+   "pct_1Oct_among_1991_2019": 11.0,
+   "pct_1Oct_among_1980_2019": 18.0,
+   "missing_days": 0,
+   "hot_days_sep_feb": 11,
+   "hot_days_valid": 179,
+   "hot_days_window_days": 181,
+   "hot_days_status": "count",
+   "rain_days_reported": {
+    "JJA_early_season": [
+     84,
+     92
+    ],
+    "SON_spring": [
+     91,
+     91
+    ],
+    "DJF_summer": [
+     90,
+     90
+    ],
+    "MAM_autumn": [
+     92,
+     92
+    ],
+    "annual": [
+     357,
+     365
+    ]
+   },
+   "rain": {
+    "JJA_early_season": 80.4,
+    "SON_spring": 339.5,
+    "DJF_summer": 445.1,
+    "MAM_autumn": 180.3,
+    "annual": 1278.2
+   },
+   "rain_rank_wettest_first": {
+    "JJA_early_season": 38,
+    "SON_spring": 25,
+    "DJF_summer": 27,
+    "MAM_autumn": 35,
+    "annual": 33
+   }
+  },
+  "2017/18": {
+   "tmean_anom_vs_1991_2020": {
+    "JJA": 0.17,
+    "SON": 1.04,
+    "DJF": -0.59,
+    "MAM": 1.17
+   },
+   "tmax_anom": {
+    "JJA": 0.18,
+    "SON": 1.41,
+    "DJF": -0.97,
+    "MAM": 1.47
+   },
+   "tmin_anom": {
+    "JJA": 0.58,
+    "SON": 0.75,
+    "DJF": -0.09,
+    "MAM": 1.4
+   },
+   "tmean_anom_available_months": {
+    "JJA": [
+     0.17,
+     "Jun-Jul-Aug"
+    ],
+    "SON": [
+     1.04,
+     "Sep-Oct-Nov"
+    ],
+    "DJF": [
+     -0.59,
+     "Dec-Jan-Feb"
+    ],
+    "MAM": [
+     1.17,
+     "Mar-Apr-May"
+    ]
+   },
+   "n_months_per_season": {
+    "JJA": 3,
+    "SON": 3,
+    "DJF": 3,
+    "MAM": 3
+   },
+   "thermal_time_to_1Sep": 587.6999999999999,
+   "thermal_time_to_1Oct": 1009.8000000000001,
+   "thermal_time_to_1Nov": 1417.3,
+   "pct_1Oct_among_1991_2019": 96.0,
+   "pct_1Oct_among_1980_2019": 97.0,
+   "missing_days": 30,
+   "hot_days_sep_feb": 22,
+   "hot_days_valid": 181,
+   "hot_days_window_days": 181,
+   "hot_days_status": "count",
+   "rain_days_reported": {
+    "JJA_early_season": [
+     92,
+     92
+    ],
+    "SON_spring": [
+     91,
+     91
+    ],
+    "DJF_summer": [
+     90,
+     90
+    ],
+    "MAM_autumn": [
+     87,
+     92
+    ],
+    "annual": [
+     330,
+     365
+    ]
+   },
+   "rain": {
+    "JJA_early_season": 282.0,
+    "SON_spring": 377.8,
+    "DJF_summer": 613.5,
+    "MAM_autumn": 378.2,
+    "annual": 1470.2
+   },
+   "rain_rank_wettest_first": {
+    "JJA_early_season": 20,
+    "SON_spring": 19,
+    "DJF_summer": 9,
+    "MAM_autumn": 16,
+    "annual": 26
+   }
+  },
+  "2018/19": {
+   "tmean_anom_vs_1991_2020": {
+    "JJA": null,
+    "SON": null,
+    "DJF": 1.42,
+    "MAM": 1.32
+   },
+   "tmax_anom": {
+    "JJA": null,
+    "SON": -0.2,
+    "DJF": 1.6,
+    "MAM": 0.83
+   },
+   "tmin_anom": {
+    "JJA": null,
+    "SON": null,
+    "DJF": 1.16,
+    "MAM": 1.69
+   },
+   "tmean_anom_available_months": {
+    "JJA": [
+     -0.34,
+     "Aug"
+    ],
+    "SON": [
+     0.29,
+     "Oct-Nov"
+    ],
+    "DJF": [
+     1.42,
+     "Dec-Jan-Feb"
+    ],
+    "MAM": [
+     1.32,
+     "Mar-Apr-May"
+    ]
+   },
+   "n_months_per_season": {
+    "JJA": 1,
+    "SON": 2,
+    "DJF": 3,
+    "MAM": 3
+   },
+   "thermal_time_to_1Sep": NaN,
+   "thermal_time_to_1Oct": NaN,
+   "thermal_time_to_1Nov": NaN,
+   "pct_1Oct_among_1991_2019": NaN,
+   "pct_1Oct_among_1980_2019": NaN,
+   "missing_days": 32,
+   "hot_days_sep_feb": 43,
+   "hot_days_valid": 167,
+   "hot_days_window_days": 181,
+   "hot_days_status": "lower bound (fewer than 170 days reported)",
+   "rain_days_reported": {
+    "JJA_early_season": [
+     21,
+     92
+    ],
+    "SON_spring": [
+     65,
+     91
+    ],
+    "DJF_summer": [
+     88,
+     90
+    ],
+    "MAM_autumn": [
+     92,
+     92
+    ],
+    "annual": [
+     296,
+     365
+    ]
+   },
+   "rain": {
+    "JJA_early_season": null,
+    "SON_spring": null,
+    "DJF_summer": 606.3,
+    "MAM_autumn": 392.7,
+    "annual": null
+   },
+   "rain_rank_wettest_first": {
+    "JJA_early_season": null,
+    "SON_spring": null,
+    "DJF_summer": 11,
+    "MAM_autumn": 15,
+    "annual": null
+   }
+  }
+ },
+ "thermal_time_1991_2019_reference_n": 28,
+ "hot_days_range_complete_years": [
+  2,
+  41
+ ]
+}

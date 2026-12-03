@@ -1,0 +1,5 @@
+site,buffer_km,months,median,lowest,highest,months_below_10,months_below_5
+CP_rooftop_2018_2324,1,78,10.11,0.48,29.11,36,16
+CP_rooftop_2018_2324,5,78,10.16,1.03,28.93,38,15
+HC_terrace_1981_82,1,78,10.03,1.0,28.6,37,13
+HC_terrace_1981_82,5,78,10.5,0.87,28.65,35,15

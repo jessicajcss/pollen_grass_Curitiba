@@ -1,0 +1,13 @@
+year,month,published_mean,grains_if_every_day_valid,valid_days,exact95_low,exact95_high,number_of_possible_pairs
+2023,August,6.0,41.0,31,4.3,8.1,11
+2023,September,7.8,52.0,30,5.8,10.2,10
+2023,October,5.1,35.0,31,3.5,7.1,13
+2023,November,4.6,,30,,,0
+2023,December,2.5,17.0,31,1.4,4.0,11
+2024,January,5.0,,31,,,12
+2024,February,4.4,,29,,,0
+2024,March,6.1,42.0,31,4.4,8.2,11
+2024,April,2.8,,30,,,10
+2024,May,1.9,13.0,31,1.0,3.2,11
+2024,June,2.4,16.0,30,1.4,3.9,9
+2024,July,2.2,15.0,31,1.2,3.6,5

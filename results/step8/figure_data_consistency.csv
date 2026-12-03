@@ -1,0 +1,7 @@
+series,values_compared,tolerance,agree
+"monthly mean Poaceae concentration, 2023-2024 (Figures 3C and 5)",12,0.0,True
+monthly asthma admissions (Figure 5),12,0.0,True
+"median greenness dates, Centro ring (Figure 3D; Figure S4)",5,0.0,True
+"median greenness dates, Hospital ring (Figure 3D; Figure S4)",5,0.0,True
+"grass-dominated and urban shares within 10 km, 1985 and 2024, Centro ring (Figure 4a)",4,0.011,True
+"grass-dominated and urban shares within 10 km, 1985 and 2024, Hospital ring (Figure 4a)",4,0.011,True

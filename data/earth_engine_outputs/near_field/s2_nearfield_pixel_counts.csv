@@ -1,0 +1,4 @@
+near_1km_lowveg,near_2km_lowveg,near_2km_turflike,near_2km_seasonal,far_5_10km_grass,pollen_year,source,n_dates,n_tiles,crs
+6201,18940,4902,14038,27597,2017/18,L1C,28,53,EPSG:32722
+6822,21567,5828,15739,27597,2018/19,L1C,38,70,EPSG:32722
+5472,17200,7822,9378,23530,2023/24,L2A,43,76,EPSG:32722

@@ -1,0 +1,5 @@
+pollutant,months,months_with_a_value_on_every_calendar_day,months_with_fewer_values,months_with_more_values,fewest_values_in_a_month
+PM2.5,192,192,0,0,28
+O3,192,192,0,0,28
+NO2,192,192,0,0,28
+PM10,192,192,0,0,28

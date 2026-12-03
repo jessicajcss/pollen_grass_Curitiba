@@ -1,0 +1,84 @@
+Collection identifier 11.0, 40 annual images (1985–2024), EPSG:4326, pixel of 0.000269 degrees
+
+Ring tables of the paper against the pixel-area sums on the native grid:
+                site        ring  years  ring_ha_native_grid  ring_ha_ring_table  largest_ring_area_difference_ha  largest_difference_grass_share_pp  largest_difference_urban_share_pp
+CP_rooftop_2018_2324 ann_10_25km     40            164806.23           164806.23                              0.0                             0.0062                             0.0048
+CP_rooftop_2018_2324   ann_1_2km     40               941.50              941.50                              0.0                             0.0000                             0.0000
+CP_rooftop_2018_2324   ann_2_5km     40              6591.63             6591.63                              0.0                             0.0001                             0.0002
+CP_rooftop_2018_2324  ann_5_10km     40             23542.97            23542.97                              0.0                             0.0013                             0.0005
+CP_rooftop_2018_2324    buf_10km     40             31390.12            31390.12                              0.0                             0.0009                             0.0004
+CP_rooftop_2018_2324     buf_1km     40               313.70              313.70                              0.0                             0.0000                             0.0001
+CP_rooftop_2018_2324    buf_25km     40            196196.76           196196.76                              0.0                             0.0053                             0.0040
+CP_rooftop_2018_2324     buf_2km     40              1255.23             1255.23                              0.0                             0.0000                             0.0000
+CP_rooftop_2018_2324     buf_5km     40              7846.94             7846.94                              0.0                             0.0001                             0.0001
+  HC_terrace_1981_82 ann_10_25km     40            164805.47           164805.47                              0.0                             0.0060                             0.0105
+  HC_terrace_1981_82   ann_1_2km     40               941.51              941.51                              0.0                             0.0000                             0.0000
+  HC_terrace_1981_82   ann_2_5km     40              6591.61             6591.61                              0.0                             0.0006                             0.0010
+  HC_terrace_1981_82  ann_5_10km     40             23542.86            23542.86                              0.0                             0.0030                             0.0072
+  HC_terrace_1981_82    buf_10km     40             31390.01            31390.01                              0.0                             0.0024                             0.0056
+  HC_terrace_1981_82     buf_1km     40               313.70              313.70                              0.0                             0.0000                             0.0000
+  HC_terrace_1981_82    buf_25km     40            196195.90           196195.90                              0.0                             0.0047                             0.0094
+  HC_terrace_1981_82     buf_2km     40              1255.24             1255.24                              0.0                             0.0000                             0.0000
+  HC_terrace_1981_82     buf_5km     40              7846.94             7846.94                              0.0                             0.0005                             0.0008
+
+Class transitions 1985-2024 within 5 km:
+                site  transitions  largest_difference_ha  changed_class_ha_native_grid  changed_class_ha_ring_table
+CP_rooftop_2018_2324           18                    0.0                         414.9                        414.9
+  HC_terrace_1981_82           32                    0.0                         393.3                        393.3
+
+Comparison printed by the notebook: 18 of 18 land-cover lines agree with the printed numbers (run 2026-12-02T23:16:15Z); the other 2 lines record the TROPOMI support and the images found
+
+TROPOMI, valid Level-3 images per grid cell and month, buffer means (July 2018 to December 2024):
+                site  buffer_km  months  median  lowest  highest  months_below_10  months_below_5
+CP_rooftop_2018_2324          1      78   10.11    0.48    29.11               36              16
+CP_rooftop_2018_2324          5      78   10.16    1.03    28.93               38              15
+  HC_terrace_1981_82          1      78   10.03    1.00    28.60               37              13
+  HC_terrace_1981_82          5      78   10.50    0.87    28.65               35              15
+
+Median of each calendar month:
+calendar_month                   1    2    3    4     5     6     7     8     9    10   11   12
+site                 buffer_km                                                                 
+CP_rooftop_2018_2324 1          7.9  6.4  6.2  8.8  16.6  16.5  20.8  20.0  12.2  8.1  6.8  5.0
+                     5          8.6  6.7  6.5  8.7  16.9  16.4  20.1  20.0  11.7  9.4  7.0  5.4
+HC_terrace_1981_82   1          9.5  6.2  6.5  8.4  17.0  15.8  20.6  19.9  10.5  9.8  7.1  5.3
+                     5          9.7  6.7  6.7  8.4  16.6  16.3  21.4  19.6  11.5  9.6  7.1  5.6
+
+Month of the highest column in each full year, with its valid images per grid cell:
+                site  buffer_km  year  month_of_the_highest_column  valid_retrievals_per_pixel_in_that_month
+CP_rooftop_2018_2324          1  2019                            7                                      23.0
+CP_rooftop_2018_2324          1  2020                            8                                      23.8
+CP_rooftop_2018_2324          1  2021                            5                                      12.1
+CP_rooftop_2018_2324          1  2022                            5                                      15.7
+CP_rooftop_2018_2324          1  2023                            5                                      17.5
+CP_rooftop_2018_2324          1  2024                            7                                      15.0
+CP_rooftop_2018_2324          5  2019                            7                                      22.9
+CP_rooftop_2018_2324          5  2020                            8                                      23.0
+CP_rooftop_2018_2324          5  2021                            5                                      12.4
+CP_rooftop_2018_2324          5  2022                            5                                      15.8
+CP_rooftop_2018_2324          5  2023                            5                                      17.9
+CP_rooftop_2018_2324          5  2024                            7                                      15.5
+  HC_terrace_1981_82          1  2019                            4                                       7.9
+  HC_terrace_1981_82          1  2020                           12                                       2.6
+  HC_terrace_1981_82          1  2021                            5                                      13.1
+  HC_terrace_1981_82          1  2022                            5                                      15.9
+  HC_terrace_1981_82          1  2023                            5                                      18.0
+  HC_terrace_1981_82          1  2024                            7                                      15.7
+  HC_terrace_1981_82          5  2019                            7                                      22.8
+  HC_terrace_1981_82          5  2020                            8                                      23.5
+  HC_terrace_1981_82          5  2021                            5                                      12.9
+  HC_terrace_1981_82          5  2022                            5                                      15.2
+  HC_terrace_1981_82          5  2023                            5                                      17.9
+  HC_terrace_1981_82          5  2024                            8                                      27.4
+
+Series drawn in Figure S9 against the support table:
+      series  months  largest_relative_difference_of_the_mean_column  largest_difference_of_the_support_count  months_marked_below_10
+UFPR|buf_1km      78                                          0.0040                                    0.005                      36
+UFPR|buf_5km      78                                          0.0028                                    0.005                      38
+  HC|buf_1km      78                                          0.0031                                    0.005                      37
+  HC|buf_5km      78                                          0.0031                                    0.005                      35
+
+Images that cover the samplers on the dates of Figure S1b-d:
+figure       date                 site               collection                                                   product_id  scene_cloud_pct
+   S1c 2018-08-08   Centro Politécnico COPERNICUS/S2_HARMONIZED S2A_MSIL1C_20180808T132231_N0206_R038_T22JFS_20180808T170553        64.164200
+   S1d 2023-08-17   Centro Politécnico COPERNICUS/S2_HARMONIZED S2B_MSIL1C_20230817T132239_N0509_R038_T22JFS_20230817T150321         5.674102
+   S1b 1981-08-04 Hospital de Clínicas      LANDSAT/LM02/C02/T2                     LM02_L1TP_237078_19810804_20260917_02_T2         0.000000

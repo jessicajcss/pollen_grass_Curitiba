@@ -1,0 +1,32 @@
+Shares of the land in each ring (%):
+                              site        ring  ring_area_ha                                      classes  share_1985_pct  share_2024_pct  decline_pct  share_of_loss_before_2000_pct
+   Centro Politecnico (Hirst site)     buf_5km          7847         grassland + pasture + mosaic of uses            4.64            0.25         94.7                           92.0
+   Centro Politecnico (Hirst site)     buf_5km          7847 grassland + pasture (without mosaic of uses)            3.72            0.02         99.4                           89.8
+   Centro Politecnico (Hirst site)     buf_5km          7847                                   urban area           94.60           99.63          NaN                            NaN
+   Centro Politecnico (Hirst site)    buf_10km         31390         grassland + pasture + mosaic of uses           17.44            6.80         61.0                           83.4
+   Centro Politecnico (Hirst site)    buf_10km         31390 grassland + pasture (without mosaic of uses)           11.70            3.61         69.2                           68.6
+   Centro Politecnico (Hirst site)    buf_10km         31390                                   urban area           75.81           87.78          NaN                            NaN
+   Centro Politecnico (Hirst site) ann_10_25km        164806         grassland + pasture + mosaic of uses           35.66           21.53         39.6                           87.2
+   Centro Politecnico (Hirst site) ann_10_25km        164806 grassland + pasture (without mosaic of uses)           25.13           12.86         48.8                           43.3
+   Centro Politecnico (Hirst site) ann_10_25km        164806                                   urban area           14.53           23.58          NaN                            NaN
+Hospital de Clinicas (Durham site)     buf_5km          7847         grassland + pasture + mosaic of uses            3.96            0.70         82.2                           73.0
+Hospital de Clinicas (Durham site)     buf_5km          7847 grassland + pasture (without mosaic of uses)            2.20            0.20         90.9                           76.6
+Hospital de Clinicas (Durham site)     buf_5km          7847                                   urban area           93.24           96.88          NaN                            NaN
+Hospital de Clinicas (Durham site)    buf_10km         31390         grassland + pasture + mosaic of uses           13.15            3.38         74.3                           80.7
+Hospital de Clinicas (Durham site)    buf_10km         31390 grassland + pasture (without mosaic of uses)            9.67            1.51         84.4                           70.6
+Hospital de Clinicas (Durham site)    buf_10km         31390                                   urban area           75.26           87.15          NaN                            NaN
+Hospital de Clinicas (Durham site) ann_10_25km        164805         grassland + pasture + mosaic of uses           34.78           21.20         39.0                           87.0
+Hospital de Clinicas (Durham site) ann_10_25km        164805 grassland + pasture (without mosaic of uses)           24.45           12.51         48.8                           42.7
+Hospital de Clinicas (Durham site) ann_10_25km        164805                                   urban area           14.43           23.20          NaN                            NaN
+
+Centro Politecnico (Hirst site), 5 km ring: 415 ha changed class between 1985 and 2024; largest transitions:
+            from         to  area_ha
+         pasture urban area    276.0
+  mosaic of uses urban area     66.0
+forest formation urban area     48.0
+
+Hospital de Clinicas (Durham site), 5 km ring: 393 ha changed class between 1985 and 2024; largest transitions:
+            from         to  area_ha
+         pasture urban area    110.0
+  mosaic of uses urban area     89.0
+forest formation urban area     85.0

@@ -1,0 +1,19 @@
+from_code,from,to_code,to,area_ha
+24,urban area,24,urban area,7423.361500337543
+15,pasture,24,urban area,275.9923704450544
+21,mosaic of uses,24,urban area,65.72977681729189
+3,forest formation,24,urban area,47.78835982938881
+15,pasture,21,mosaic of uses,6.555514752197268
+21,mosaic of uses,21,mosaic of uses,5.989053424072269
+15,pasture,25,other non-vegetated,5.1791460937499965
+25,other non-vegetated,21,mosaic of uses,5.018025183105467
+39,soybean,24,urban area,3.2374359436035163
+15,pasture,3,forest formation,2.4282252075195316
+25,other non-vegetated,24,urban area,1.6187977478027344
+15,pasture,15,pasture,1.456883935546875
+25,other non-vegetated,25,other non-vegetated,1.1330433471679688
+21,mosaic of uses,25,other non-vegetated,0.566569921875
+33,river/lake/ocean,24,urban area,0.4046197998046875
+21,mosaic of uses,15,pasture,0.24281363525390626
+25,other non-vegetated,15,pasture,0.16187664184570313
+3,forest formation,3,forest formation,0.08093947143554688

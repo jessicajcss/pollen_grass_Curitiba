@@ -1,0 +1,13 @@
+pollen_year,class,label,matched_dates,usable_months,near_interval,near_amplitude,far_interval,far_amplitude,greenup_shift_months_vs_far
+2017/18,near_1km_lowveg,low vegetation within 1 km,20,7,2017-09 -> 2017-11,0.151,2017-09 -> 2017-11,0.199,0
+2017/18,near_2km_lowveg,low vegetation within 2 km,20,7,2017-09 -> 2017-11,0.139,2017-09 -> 2017-11,0.199,0
+2017/18,near_2km_turflike,"within 2 km, low amplitude",20,7,2017-09 -> 2017-11,0.1,2017-09 -> 2017-11,0.199,0
+2017/18,near_2km_seasonal,"within 2 km, seasonal",20,7,2017-09 -> 2017-11,0.151,2017-09 -> 2017-11,0.199,0
+2018/19,near_1km_lowveg,low vegetation within 1 km,29,8,2018-09 -> 2018-12,0.162,2018-09 -> 2018-12,0.238,0
+2018/19,near_2km_lowveg,low vegetation within 2 km,29,8,2018-09 -> 2018-12,0.15,2018-09 -> 2018-12,0.238,0
+2018/19,near_2km_turflike,"within 2 km, low amplitude",29,8,2018-09 -> 2018-12,0.086,2018-09 -> 2018-12,0.238,0
+2018/19,near_2km_seasonal,"within 2 km, seasonal",29,8,2018-09 -> 2018-12,0.172,2018-09 -> 2018-12,0.238,0
+2023/24,near_1km_lowveg,low vegetation within 1 km,28,9,2023-08 -> 2023-09,0.128,2023-08 -> 2023-09,0.152,0
+2023/24,near_2km_lowveg,low vegetation within 2 km,28,9,2023-09 -> 2023-10,0.117,2023-08 -> 2023-09,0.152,1
+2023/24,near_2km_turflike,"within 2 km, low amplitude",28,9,2023-08 -> 2023-09,0.088,2023-08 -> 2023-09,0.152,0
+2023/24,near_2km_seasonal,"within 2 km, seasonal",28,9,2023-09 -> 2023-10,0.141,2023-08 -> 2023-09,0.152,1

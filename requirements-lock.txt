@@ -1,0 +1,10 @@
+# Exact versions of the environment in which run_all.py reproduced every listed number and the figures of the paper were drawn
+# (Python 3.13.18). Install with:  pip install -r requirements-lock.txt
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+Pillow==12.3.0
+# optional: Figure 2 (HTML layout photographed by a headless browser) and faster GeoTIFF reading
+playwright==1.63.0
+rasterio==1.5.2

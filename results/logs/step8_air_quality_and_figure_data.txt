@@ -1,0 +1,22 @@
+SISAM municipal export, 2010-2025. Months with one value on every calendar day (dates de-duplicated before counting):
+pollutant  months  months_with_a_value_on_every_calendar_day  months_with_fewer_values  months_with_more_values  fewest_values_in_a_month
+    PM2.5     192                                        192                         0                        0                        28
+       O3     192                                        192                         0                        0                        28
+      NO2     192                                        192                         0                        0                        28
+     PM10     192                                        192                         0                        0                        28
+
+Month of the highest monthly mean of each year, and seasonal means (ug m-3):
+pollutant  years  years_peak_in_September  years_peak_in_August_or_September  years_peak_in_May_to_August  mean_August_September  mean_February_April
+    PM2.5     16                        7                                 12                            8                   14.8                  9.0
+       O3     16                       13                                 14                            1                   53.2                 35.9
+      NO2     16                        0                                  5                           16                    4.7                  4.0
+     PM10     16                        7                                 12                            8                   21.0                 12.9
+
+Figure data against the other steps:
+                                                                                 series  values_compared  tolerance  agree
+                       monthly mean Poaceae concentration, 2023-2024 (Figures 3C and 5)               12      0.000   True
+                                                   monthly asthma admissions (Figure 5)               12      0.000   True
+                             median greenness dates, Centro ring (Figure 3D; Figure S4)                5      0.000   True
+                           median greenness dates, Hospital ring (Figure 3D; Figure S4)                5      0.000   True
+  grass-dominated and urban shares within 10 km, 1985 and 2024, Centro ring (Figure 4a)                4      0.011   True
+grass-dominated and urban shares within 10 km, 1985 and 2024, Hospital ring (Figure 4a)                4      0.011   True

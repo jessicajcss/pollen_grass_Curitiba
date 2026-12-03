@@ -1,0 +1,93 @@
+bias,rmse,r,n,scale,era_cell,variable
+-0.84,0.93,0.988,192,monthly 2003–2024,HC,t2m
+-0.806,0.823,0.985,16,"monthly, calendar month 01",HC,t2m
+-0.859,0.88,0.968,16,"monthly, calendar month 02",HC,t2m
+-0.786,0.808,0.984,15,"monthly, calendar month 03",HC,t2m
+-0.759,0.803,0.98,17,"monthly, calendar month 04",HC,t2m
+-0.841,0.936,0.918,15,"monthly, calendar month 05",HC,t2m
+-1.002,1.098,0.92,14,"monthly, calendar month 06",HC,t2m
+-1.292,1.398,0.854,14,"monthly, calendar month 07",HC,t2m
+-1.232,1.317,0.814,16,"monthly, calendar month 08",HC,t2m
+-0.733,0.78,0.989,17,"monthly, calendar month 09",HC,t2m
+-0.36,0.443,0.969,17,"monthly, calendar month 10",HC,t2m
+-0.737,0.802,0.942,17,"monthly, calendar month 11",HC,t2m
+-0.803,0.826,0.977,18,"monthly, calendar month 12",HC,t2m
+-2.214,2.284,0.979,192,monthly 2003–2024,HC,tmax
+-2.61,2.633,0.97,16,"monthly, calendar month 01",HC,tmax
+-2.627,2.655,0.931,16,"monthly, calendar month 02",HC,tmax
+-2.38,2.419,0.965,15,"monthly, calendar month 03",HC,tmax
+-2.222,2.25,0.96,17,"monthly, calendar month 04",HC,tmax
+-2.079,2.122,0.927,15,"monthly, calendar month 05",HC,tmax
+-2.036,2.092,0.936,14,"monthly, calendar month 06",HC,tmax
+-2.461,2.535,0.889,14,"monthly, calendar month 07",HC,tmax
+-2.399,2.487,0.775,16,"monthly, calendar month 08",HC,tmax
+-1.681,1.745,0.984,17,"monthly, calendar month 09",HC,tmax
+-1.525,1.57,0.97,17,"monthly, calendar month 10",HC,tmax
+-2.143,2.186,0.895,17,"monthly, calendar month 11",HC,tmax
+-2.463,2.486,0.95,18,"monthly, calendar month 12",HC,tmax
+-0.138,0.412,0.99,192,monthly 2003–2024,HC,tmin
+-0.12,0.184,0.986,16,"monthly, calendar month 01",HC,tmin
+-0.074,0.178,0.975,16,"monthly, calendar month 02",HC,tmin
+-0.038,0.255,0.97,15,"monthly, calendar month 03",HC,tmin
+-0.001,0.251,0.981,17,"monthly, calendar month 04",HC,tmin
+-0.216,0.623,0.901,15,"monthly, calendar month 05",HC,tmin
+-0.243,0.55,0.909,14,"monthly, calendar month 06",HC,tmin
+-0.301,0.608,0.846,14,"monthly, calendar month 07",HC,tmin
+-0.283,0.681,0.72,16,"monthly, calendar month 08",HC,tmin
+-0.145,0.412,0.967,17,"monthly, calendar month 09",HC,tmin
+-0.004,0.195,0.971,17,"monthly, calendar month 10",HC,tmin
+-0.153,0.346,0.936,17,"monthly, calendar month 11",HC,tmin
+-0.121,0.273,0.962,18,"monthly, calendar month 12",HC,tmin
+1.173,50.677,0.764,193,monthly 2003–2024,HC,precip_mm
+-2.495,4.173,0.559,192,monthly 2003–2024,HC,days_gt_30C
+-0.827,0.909,0.989,192,monthly 2003–2024,UFPR,t2m
+-0.743,0.765,0.984,16,"monthly, calendar month 01",UFPR,t2m
+-0.785,0.81,0.965,16,"monthly, calendar month 02",UFPR,t2m
+-0.727,0.741,0.991,15,"monthly, calendar month 03",UFPR,t2m
+-0.701,0.75,0.979,17,"monthly, calendar month 04",UFPR,t2m
+-0.745,0.847,0.921,15,"monthly, calendar month 05",UFPR,t2m
+-0.867,0.977,0.919,14,"monthly, calendar month 06",UFPR,t2m
+-1.18,1.303,0.851,14,"monthly, calendar month 07",UFPR,t2m
+-1.236,1.323,0.824,16,"monthly, calendar month 08",UFPR,t2m
+-0.849,0.889,0.989,17,"monthly, calendar month 09",UFPR,t2m
+-0.491,0.558,0.965,17,"monthly, calendar month 10",UFPR,t2m
+-0.84,0.889,0.95,17,"monthly, calendar month 11",UFPR,t2m
+-0.825,0.85,0.976,18,"monthly, calendar month 12",UFPR,t2m
+-2.324,2.387,0.98,192,monthly 2003–2024,UFPR,tmax
+-2.654,2.674,0.973,16,"monthly, calendar month 01",UFPR,tmax
+-2.671,2.7,0.933,16,"monthly, calendar month 02",UFPR,tmax
+-2.438,2.472,0.965,15,"monthly, calendar month 03",UFPR,tmax
+-2.278,2.306,0.959,17,"monthly, calendar month 04",UFPR,tmax
+-2.067,2.112,0.925,15,"monthly, calendar month 05",UFPR,tmax
+-1.955,2.011,0.937,14,"monthly, calendar month 06",UFPR,tmax
+-2.422,2.508,0.874,14,"monthly, calendar month 07",UFPR,tmax
+-2.544,2.633,0.769,16,"monthly, calendar month 08",UFPR,tmax
+-1.992,2.057,0.982,17,"monthly, calendar month 09",UFPR,tmax
+-1.812,1.857,0.961,17,"monthly, calendar month 10",UFPR,tmax
+-2.404,2.443,0.886,17,"monthly, calendar month 11",UFPR,tmax
+-2.622,2.652,0.93,18,"monthly, calendar month 12",UFPR,tmax
+-0.029,0.398,0.99,192,monthly 2003–2024,UFPR,tmin
+0.043,0.154,0.987,16,"monthly, calendar month 01",UFPR,tmin
+0.093,0.192,0.973,16,"monthly, calendar month 02",UFPR,tmin
+0.13,0.277,0.968,15,"monthly, calendar month 03",UFPR,tmin
+0.159,0.307,0.98,17,"monthly, calendar month 04",UFPR,tmin
+-0.056,0.59,0.898,15,"monthly, calendar month 05",UFPR,tmin
+-0.087,0.498,0.912,14,"monthly, calendar month 06",UFPR,tmin
+-0.158,0.6,0.823,14,"monthly, calendar month 07",UFPR,tmin
+-0.213,0.64,0.756,16,"monthly, calendar month 08",UFPR,tmin
+-0.103,0.427,0.964,17,"monthly, calendar month 09",UFPR,tmin
+-0.012,0.174,0.976,17,"monthly, calendar month 10",UFPR,tmin
+-0.126,0.316,0.941,17,"monthly, calendar month 11",UFPR,tmin
+-0.038,0.249,0.964,18,"monthly, calendar month 12",UFPR,tmin
+5.555,51.037,0.763,193,monthly 2003–2024,UFPR,precip_mm
+-2.536,4.219,0.576,192,monthly 2003–2024,UFPR,days_gt_30C
+-0.655,0.984,0.973,530,"daily, hirst_2018 window",UFPR,t2m
+-2.113,2.628,0.935,530,"daily, hirst_2018 window",UFPR,tmax
+0.088,0.936,0.955,530,"daily, hirst_2018 window",UFPR,tmin
+-0.64,7.816,0.604,530,"daily, hirst_2018 window",UFPR,precip_mm
+-39.0,,,530,"daily, hirst_2018 window",UFPR,days_gt_30C (count in window)
+-0.797,1.076,0.98,733,"daily, hirst_2023_24 window",UFPR,t2m
+-2.127,2.617,0.947,733,"daily, hirst_2023_24 window",UFPR,tmax
+-0.094,0.935,0.967,733,"daily, hirst_2023_24 window",UFPR,tmin
+0.102,7.971,0.59,733,"daily, hirst_2023_24 window",UFPR,precip_mm
+-66.0,,,733,"daily, hirst_2023_24 window",UFPR,days_gt_30C (count in window)

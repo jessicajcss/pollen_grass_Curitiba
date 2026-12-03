@@ -1,0 +1,3 @@
+site,lat,lon,height_m,instrument,status
+CP_rooftop_2018_2324,-25.45052412043306,-49.23249871191231,25.0,"Hirst volumetric, grains m-3; Administration Building rooftop, Centro Politécnico (UFPR)","FILE: coordinate supplied by the author team, 22 Nov 2026"
+HC_terrace_1981_82,-25.42319437931897,-49.262227828568534,,"Durham gravimetric, grains cm-2 per 24 h; 16th-floor terrace, Hospital de Clínicas (UFPR)","FILE: terrace coordinate supplied by the author team, 22 Nov 2026"

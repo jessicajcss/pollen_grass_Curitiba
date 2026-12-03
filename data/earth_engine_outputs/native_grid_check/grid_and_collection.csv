@@ -1,0 +1,2 @@
+asset,collection_id,years,n_images,crs,crsTransform,image_ids_first_last,other_collection_ids_in_asset
+projects/mapbiomas-public/assets/brazil/lulc/v1,11.0,1985–2024,40,EPSG:4326,"[0.0002694945852358564, 0, -74.02073025380652, 0, -0.0002694945852358564, 5.405791885246045]",projects/mapbiomas-public/assets/brazil/lulc/v1/collection_11_1985_v1; projects/mapbiomas-public/assets/brazil/lulc/v1/collection_11_2024_v1,"[10.0, 10.1]"

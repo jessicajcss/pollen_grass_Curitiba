@@ -1,0 +1,85 @@
+{
+ "collection": {
+  "asset": "projects/mapbiomas-public/assets/brazil/lulc/v1",
+  "collection_id": 11.0,
+  "years": "1985–2024",
+  "images": 40,
+  "crs": "EPSG:4326",
+  "pixel_size_degrees": 0.000269
+ },
+ "rings": {
+  "rings": 18,
+  "years": 40,
+  "ring_years": 720,
+  "largest_ring_area_difference_ha": 0.0,
+  "largest_difference_grass_share_pp": 0.0062,
+  "largest_difference_urban_share_pp": 0.0105
+ },
+ "transitions_largest_difference_ha": 0.0,
+ "notebook_comparison": {
+  "lines": 20,
+  "land_cover_lines": 18,
+  "land_cover_lines_that_agree": 18,
+  "run_utc": "2026-12-02T23:16:15Z"
+ },
+ "tropomi": {
+  "months": 78,
+  "first_month": "2018-07",
+  "last_month": "2024-12",
+  "median_lowest_buffer": 10.03,
+  "median_highest_buffer": 10.5,
+  "lowest_month": 0.48,
+  "highest_month": 29.11,
+  "months_below_10_fewest": 35,
+  "months_below_10_most": 38,
+  "may_august_median_lowest": 15.8,
+  "may_august_median_highest": 21.4,
+  "october_april_median_lowest": 5.0,
+  "october_april_median_highest": 9.8,
+  "centro_politecnico_maxima_in_may_august": "12 of 12",
+  "centro_politecnico_maxima_support_lowest": 12.1,
+  "centro_politecnico_maxima_support_highest": 23.8,
+  "hospital_1km_out_of_season_maxima": [
+   {
+    "year": 2019,
+    "month": 4,
+    "valid_retrievals": 7.9
+   },
+   {
+    "year": 2020,
+    "month": 12,
+    "valid_retrievals": 2.6
+   }
+  ]
+ },
+ "figure_s9": {
+  "months_marked_1km": {
+   "UFPR|buf_1km": 36,
+   "HC|buf_1km": 37
+  },
+  "largest_relative_difference_of_the_mean_column": 0.004
+ },
+ "figure_s1": [
+  {
+   "figure": "S1c",
+   "date": "2018-08-08",
+   "collection": "COPERNICUS/S2_HARMONIZED",
+   "product_id": "S2A_MSIL1C_20180808T132231_N0206_R038_T22JFS_20180808T170553",
+   "scene_cloud_pct": 64.1642
+  },
+  {
+   "figure": "S1d",
+   "date": "2023-08-17",
+   "collection": "COPERNICUS/S2_HARMONIZED",
+   "product_id": "S2B_MSIL1C_20230817T132239_N0509_R038_T22JFS_20230817T150321",
+   "scene_cloud_pct": 5.67410194392188
+  },
+  {
+   "figure": "S1b",
+   "date": "1981-08-04",
+   "collection": "LANDSAT/LM02/C02/T2",
+   "product_id": "LM02_L1TP_237078_19810804_20260917_02_T2",
+   "scene_cloud_pct": 0.0
+  }
+ ]
+}

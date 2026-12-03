@@ -1,0 +1,16 @@
+pollen_year,class,n_pixels_class,dates,dates_kept,median_cloudfree_frac,months_with_data,months_usable
+2017/18,near_1km_lowveg,6201,28,22,0.998,10,7
+2017/18,near_2km_lowveg,18940,28,21,1.0,10,7
+2017/18,near_2km_turflike,4902,28,21,1.001,10,7
+2017/18,near_2km_seasonal,14038,28,21,1.0,10,7
+2017/18,far_5_10km_grass,27597,28,21,0.966,9,7
+2018/19,near_1km_lowveg,6822,38,32,0.999,12,10
+2018/19,near_2km_lowveg,21567,38,31,1.004,12,9
+2018/19,near_2km_turflike,5828,38,31,1.003,12,9
+2018/19,near_2km_seasonal,15739,38,31,1.004,12,9
+2018/19,far_5_10km_grass,27597,38,31,0.95,12,10
+2023/24,near_1km_lowveg,5472,43,28,0.998,12,9
+2023/24,near_2km_lowveg,17200,43,29,1.002,12,9
+2023/24,near_2km_turflike,7822,43,29,1.003,12,9
+2023/24,near_2km_seasonal,9378,43,29,1.001,12,9
+2023/24,far_5_10km_grass,23530,43,30,0.968,12,9

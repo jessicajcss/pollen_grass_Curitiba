@@ -1,0 +1,60 @@
+Conversion factor CF = 4.501 grains m-3 per grain counted; one traverse examines 1.54% of the trace
+2018 daily maximum 27 grains m-3 = 6.00 x CF, that is 6 grains counted
+2018 daily maximum 23 grains m-3 = 5.11 x CF, that is 5 grains counted
+
+Monthly means of 2023-2024, if every day of the month was valid:
+ year     month  published_mean  grains_if_every_day_valid  valid_days  exact95_low  exact95_high  number_of_possible_pairs
+ 2023    August             6.0                       41.0          31          4.3           8.1                        11
+ 2023 September             7.8                       52.0          30          5.8          10.2                        10
+ 2023   October             5.1                       35.0          31          3.5           7.1                        13
+ 2023  November             4.6                        NaN          30          NaN           NaN                         0
+ 2023  December             2.5                       17.0          31          1.4           4.0                        11
+ 2024   January             5.0                        NaN          31          NaN           NaN                        12
+ 2024  February             4.4                        NaN          29          NaN           NaN                         0
+ 2024     March             6.1                       42.0          31          4.4           8.2                        11
+ 2024     April             2.8                        NaN          30          NaN           NaN                        10
+ 2024       May             1.9                       13.0          31          1.0           3.2                        11
+ 2024      June             2.4                       16.0          30          1.4           3.9                         9
+ 2024      July             2.2                       15.0          31          1.2           3.6                         5
+
+Means that no whole number of grains can produce, for any number of valid days: November 2023 (4.6), February 2024 (4.4)
+
+Exact conditional tests:
+       month_a month_b  grains_a_every_day_valid  grains_b_every_day_valid  p_every_day_valid  smallest_p_with_20_or_more_valid_days
+September 2023   March                        52                        42               0.26                                   0.24
+September 2023  August                        52                        41               0.21                                   0.20
+
+Reading: under these scenario assumptions, a p-value above 0.05 is a lack of evidence for a difference. It does not show that the two months were equal.
+
+September, March and August against every other month (pairs with 20 or more valid days per month):
+high_month other_month  other_published_mean  pairs_high_month  pairs_other_month   smallest_p  largest_p  other_is_one_of_the_five_lowest
+ September     October                   5.1                 6                  8 5.300000e-02   0.130000                            False
+ September    November                   4.6                 6                  0          NaN        NaN                            False
+ September    December                   2.5                 6                  7 1.100000e-05   0.000460                             True
+ September     January                   5.0                 6                  7 4.400000e-02   0.097000                            False
+ September    February                   4.4                 6                  0          NaN        NaN                            False
+ September       April                   2.8                 6                  5 9.600000e-05   0.001100                             True
+ September         May                   1.9                 6                  6 5.600000e-07   0.000031                             True
+ September        June                   2.4                 6                  5 1.200000e-05   0.000260                             True
+ September        July                   2.2                 6                  5 3.400000e-06   0.000075                             True
+     March     October                   5.1                 8                  8 4.500000e-01   0.610000                            False
+     March    November                   4.6                 8                  0          NaN        NaN                            False
+     March    December                   2.5                 8                  7 1.500000e-03   0.014000                             True
+     March     January                   5.0                 8                  7 3.900000e-01   0.570000                            False
+     March    February                   4.4                 8                  0          NaN        NaN                            False
+     March       April                   2.8                 8                  5 4.400000e-03   0.026000                             True
+     March         May                   1.9                 8                  6 1.000000e-04   0.002200                             True
+     March        June                   2.4                 8                  5 9.400000e-04   0.008500                             True
+     March        July                   2.2                 8                  5 4.300000e-04   0.003000                             True
+    August     October                   5.1                 5                  8 4.900000e-01   0.680000                            False
+    August    November                   4.6                 5                  0          NaN        NaN                            False
+    August    December                   2.5                 5                  7 2.000000e-03   0.011000                             True
+    August     January                   5.0                 5                  7 4.500000e-01   0.590000                            False
+    August    February                   4.4                 5                  0          NaN        NaN                            False
+    August       April                   2.8                 5                  5 5.700000e-03   0.028000                             True
+    August         May                   1.9                 5                  6 1.400000e-04   0.002600                             True
+    August        June                   2.4                 5                  5 1.400000e-03   0.009500                             True
+    August        July                   2.2                 5                  5 5.900000e-04   0.003400                             True
+
+The five lowest months: May, July, June, December, April
+Largest p of each high month against the five lowest months: September 0.0011; March 0.026; August 0.028

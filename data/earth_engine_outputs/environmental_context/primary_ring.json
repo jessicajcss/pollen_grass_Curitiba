@@ -1,0 +1,1 @@
+{"MIN_PIX": 10, "SNR_MIN": 3.0, "primary_ring": {"UFPR": "buf_10km", "HC": "buf_10km"}, "smallest_usable_ring_per_site": {"UFPR": "buf_10km", "HC": "buf_5km"}, "common_ring": "buf_10km"}

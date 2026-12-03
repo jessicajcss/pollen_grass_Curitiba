@@ -1,0 +1,9 @@
+station_code,variable,days_with_20h_air_temperature,days_with_20h_of_the_variable,accepted_on_air_temperature_but_not_on_the_variable,accepted_on_the_variable_only,days_on_which_the_two_rules_differ,days_that_pass_either_rule
+A807,tmax,6960,6954,7,1,8,6961
+A807,tmin,6960,6954,7,1,8,6961
+A819,tmax,5588,5588,0,0,0,5588
+A819,tmin,5588,5588,0,0,0,5588
+A874,tmax,5002,5002,0,0,0,5002
+A874,tmin,5002,5002,0,0,0,5002
+B806,tmax,3594,3584,10,0,10,3594
+B806,tmin,3594,3587,9,2,11,3596

@@ -1,0 +1,13 @@
+site,ring,share_min,n_pollen_years,median_pixels,greenup_15_median,midgreenup_50_median,onset_75pct_Khwarahm_median,peak_median,senescence_90_median,dormancy_15_median
+UFPR,buf_10km,0.5,24,399.0,13 Sep,15 Oct,01 Nov,19 Dec,17 Jan,10 Jun
+UFPR,buf_10km,0.25,24,644.0,13 Sep,16 Oct,01 Nov,19 Dec,17 Jan,10 Jun
+UFPR,buf_10km,0.75,24,214.0,13 Sep,07 Oct,01 Nov,19 Dec,17 Jan,10 Jun
+UFPR,ann_10_25km,0.5,24,5012.0,14 Sep,01 Nov,17 Nov,01 Jan,17 Jan,25 May
+UFPR,ann_10_25km,0.25,24,9560.0,14 Sep,01 Nov,17 Nov,01 Jan,17 Jan,25 May
+UFPR,ann_10_25km,0.75,24,2045.0,14 Sep,23 Oct,17 Nov,01 Jan,17 Jan,25 May
+HC,buf_10km,0.5,24,160.0,14 Sep,16 Oct,01 Nov,19 Dec,17 Jan,10 Jun
+HC,buf_10km,0.25,24,411.0,14 Sep,16 Oct,17 Nov,19 Dec,17 Jan,10 Jun
+HC,buf_10km,0.75,24,52.0,14 Sep,16 Oct,16 Nov,01 Jan,17 Jan,10 Jun
+HC,ann_10_25km,0.5,24,4854.0,14 Sep,31 Oct,17 Nov,01 Jan,17 Jan,25 May
+HC,ann_10_25km,0.25,24,9294.0,14 Sep,01 Nov,17 Nov,01 Jan,17 Jan,25 May
+HC,ann_10_25km,0.75,24,2000.0,14 Sep,23 Oct,17 Nov,01 Jan,17 Jan,02 Jun

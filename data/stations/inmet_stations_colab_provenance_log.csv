@@ -1,0 +1,13 @@
+written_utc,file,source,identifier,parameters,status
+2026-12-02T22:56:58Z,derived/inmet_zip_inventory.csv,INMET Dados Históricos (yearly zips in Drive),/content/drive/MyDrive/curitiba_grass_pollen/raw/inmet,"{""years"": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], ""codes"": [""A807"", ""B806"", ""A819"", ""A874""]}",FILE (INMET)
+2026-12-02T23:05:16Z,derived/inmet_zip_inventory.csv,INMET Dados Históricos (yearly zips in Drive),/content/drive/MyDrive/pollen/first_revision/data_digging/phase1_outputs/raw/inmet,"{""years"": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], ""codes"": [""A807"", ""B806"", ""A819"", ""A874""]}",FILE (INMET)
+2026-12-02T23:05:29Z,derived/inmet_station_metadata.csv,INMET Dados Históricos (file headers),A807;B806;A819;A874,{},FILE (INMET)
+2026-12-02T23:05:30Z,derived/inmet_daily_all_stations.csv,INMET Dados Históricos (yearly zips),A807;B806;A819;A874,"{""min_hours"": 20, ""hours_counted_on"": ""each variable""}",FILE (INMET)
+2026-12-02T23:05:30Z,derived/inmet_hours_per_variable.csv,derived,section 2,"{""min_hours"": 20}",DERIVED
+2026-12-02T23:05:30Z,derived/inmet_monthly_by_station.csv,derived,section 2,"{""min_days_month"": 25}",DERIVED
+2026-12-02T23:05:30Z,derived/inmet_annual_by_station.csv,derived,section 2,"{""min_days_year"": 330}",DERIVED
+2026-12-02T23:05:30Z,derived/inmet_completeness_station_year.csv,derived,section 2,"{""value"": ""valid days of Tmin per calendar year""}",DERIVED
+2026-12-02T23:05:30Z,derived/table_s2_common_days.csv,derived,section 2,"{""rule"": ""mean daily Tmin difference on common days; years with at least min_days common days"", ""min_days_year"": 330}",DERIVED
+2026-12-02T23:05:30Z,derived/table_s2_recomputed.csv,derived,section 2,"{""rule"": ""annual mean of daily Tmin; complete years only; paired differences over the overlap"", ""min_days_year"": 330}",DERIVED
+2026-12-02T23:05:30Z,derived/table_s2_sensitivity.csv,derived,section 2,"{""rules_min_days_year"": [330, 300, 200, 1]}",DERIVED
+2026-12-02T23:05:30Z,derived/inmet_A807_preseason_JJA_by_year.csv,derived,section 2,"{""months"": [6, 7, 8], ""min_days"": 80}",DERIVED

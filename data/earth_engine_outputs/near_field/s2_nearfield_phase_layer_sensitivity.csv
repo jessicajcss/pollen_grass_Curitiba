@@ -1,0 +1,6 @@
+class,month_min_layer2018,greenup_month_midpoint_layer2018,month_max_layer2018,amplitude_layer2018,greenup_shift_months_vs_far_layer2018,month_min_layer2019,greenup_month_midpoint_layer2019,month_max_layer2019,amplitude_layer2019,greenup_shift_months_vs_far_layer2019,n_pixels_layer2018,n_pixels_layer2019,same_month_min,same_greenup_month_midpoint,same_month_max,amplitude_diff
+far_5_10km_grass,2018-07,2018-10,2019-01,0.238,0,2018-07,2018-10,2019-01,0.238,0,27597,27435,True,True,True,0.0
+near_1km_lowveg,2018-07,2018-11,2019-01,0.162,1,2018-07,2018-11,2019-01,0.162,1,6822,6822,True,True,True,0.0
+near_2km_lowveg,2018-07,2018-11,2019-02,0.15,1,2018-07,2018-11,2019-02,0.15,1,21567,21567,True,True,True,0.0
+near_2km_seasonal,2018-07,2018-11,2019-02,0.172,1,2018-07,2018-11,2019-02,0.172,1,15739,15739,True,True,True,0.0
+near_2km_turflike,2018-07,2018-11,2019-01,0.086,1,2018-07,2018-11,2019-01,0.086,1,5828,5828,True,True,True,0.0

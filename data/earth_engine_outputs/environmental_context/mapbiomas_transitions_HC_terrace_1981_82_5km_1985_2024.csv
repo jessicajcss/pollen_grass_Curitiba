@@ -1,0 +1,33 @@
+from_code,from,to_code,to,area_ha
+24,urban area,24,urban area,7310.588775475226
+15,pasture,24,urban area,110.369465144426
+3,forest formation,3,forest formation,96.26318124504553
+21,mosaic of uses,24,urban area,89.04725873702698
+3,forest formation,24,urban area,85.40537426839185
+15,pasture,3,forest formation,39.10879089922737
+21,mosaic of uses,3,forest formation,25.203262981435746
+33,river/lake/ocean,33,river/lake/ocean,18.117182630830637
+21,mosaic of uses,21,mosaic of uses,17.408823375124463
+15,pasture,21,mosaic of uses,11.575415618896486
+15,pasture,15,pasture,10.688440954685587
+25,other non-vegetated,21,mosaic of uses,3.885110736083983
+21,mosaic of uses,33,river/lake/ocean,3.7834250752766927
+24,urban area,3,forest formation,3.3506070696662453
+33,river/lake/ocean,21,mosaic of uses,2.8329003845214853
+33,river/lake/ocean,15,pasture,2.5899841430664057
+41,other temporary crop,24,urban area,2.185708227539063
+3,forest formation,21,mosaic of uses,1.9047527268592985
+33,river/lake/ocean,24,urban area,1.8617726684570313
+21,mosaic of uses,15,pasture,1.8616614257812498
+24,urban area,21,mosaic of uses,1.780878771972656
+25,other non-vegetated,24,urban area,1.6187977478027344
+3,forest formation,33,river/lake/ocean,0.8904732727050779
+33,river/lake/ocean,3,forest formation,0.8904306396484375
+39,soybean,24,urban area,0.7887756195906097
+15,pasture,33,river/lake/ocean,0.7285568176269531
+25,other non-vegetated,25,other non-vegetated,0.566583203125
+21,mosaic of uses,25,other non-vegetated,0.4856479797363281
+24,urban area,15,pasture,0.4856424926757812
+3,forest formation,9,forest plantation,0.2660787295352711
+15,pasture,25,other non-vegetated,0.24282478637695312
+25,other non-vegetated,15,pasture,0.16187664184570313
